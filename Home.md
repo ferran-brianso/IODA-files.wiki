@@ -24,6 +24,10 @@ _All these objectives are in agreement with the tasks defined within a project p
 
 # Working plan
 
+# Conceptes basics:
+- En quins punts utilitzem la info bio? early or late integration
+- Com mesurem l'aportació d'aquesta info integrada?
+
 # Main steps
 
 # Main bibliographic references
