@@ -24,6 +24,9 @@ de forma modular i pràctica.
 
 # Secondary references
 
+# Scientific communications
+## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
+
 # Altres enllaços d'interès
 
 # ...
