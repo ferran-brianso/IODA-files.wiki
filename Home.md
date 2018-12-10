@@ -13,6 +13,9 @@ Prioritzarem posar la informació en apartats i subapartats ben definits, tipus 
 de forma modular i pràctica.
 
 # Calendari i terminis importants
+El calendari actual (a mitjans de desembre de 2018) passa per completar les tasques relatives a la realització de l'anàlisi integrativa (amb i sense incorporació de info biològica) abans d'acabar 2018.
+
+La resta de terminis previstos els apuntaré en forma de diagrama (que serà versió actualitzada del que es va entregar al document de projecte de tesi).
 
 # Thesis objectives
 1. To make an empirical comparison of some of the currently available dimension reduction techniques applied for the integration of omics data, focused on their ability to include biological annotations,
