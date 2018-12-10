@@ -26,16 +26,23 @@ La resta de terminis previstos els apuntaré en forma de diagrama (que serà ver
 _All these objectives are in agreement with the tasks defined within a project partially supported by Grant MTM2015-64465-C2-1-R (MINECO/FEDER) from the Ministerio de Economía y Competitividad (Spain), to which the PhD Thesis proposed here is related._
 
 # Working plan
+(Pendent d'actualització aquí)
 
 # Conceptes basics:
-- En quins punts utilitzem la info bio? early or late integration
+- En quins punts utilitzem la info bio? early or late integration?
 - Com mesurem l'aportació d'aquesta info integrada?
+- Quins criteris apliquem per afegir info biològica a les llistes de gens?
+- Amb quins criteris mapegem elements que no són pròpiament gens _sensu stricto_ (prots, miRNAs, metabolits...) a gens?
+- Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
 
 # Main steps
+(Pendent d'actualització aquí)
 
 # Main bibliographic references
+(Pendent d'actualització aquí)
 
 # Secondary references
+(Pendent d'actualització aquí)
 
 # Scientific communications
 ## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
