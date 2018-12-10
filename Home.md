@@ -41,11 +41,6 @@ _All these objectives are in agreement with the tasks defined within a project p
 # Main bibliographic references
 (Pendent d'actualització aquí)
 
-Aquest curs veig q al capítol 5 apareix l’AFM i parla de la idea de ponderar grups
-[http://factominer.free.fr/course/MOOC.html](http://factominer.free.fr/course/MOOC.html)
-Típicament es fa amb els valors propis però podríem veure si es fàcil fer-ho amb la informació biològica
-
-
 # Secondary references
 (Pendent d'actualització aquí)
 
@@ -53,5 +48,9 @@ Típicament es fa amb els valors propis però podríem veure si es fàcil fer-ho
 ## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
 
 # Altres enllaços d'interès
+
+Aquest curs veig q al capítol 5 apareix l’AFM i parla de la idea de ponderar grups. Típicament es fa amb els valors propis però podríem veure si es fàcil fer-ho amb la informació biològica
+[http://factominer.free.fr/course/MOOC.html](http://factominer.free.fr/course/MOOC.html)
+
 
 # ...
