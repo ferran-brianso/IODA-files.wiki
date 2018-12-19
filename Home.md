@@ -72,8 +72,8 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Wheelock, ÅM. Mol Biosyst. 2013 (PlaRec2017: "novel" IODA approaches)
 * Ashburner, M. Nature Genetics. 2000 (PlaRec2017: GO)
 * [de Tayrac, M. BMC Genomics 2009](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-10-32) (PlaRec2017: MFA)
-* Huang, DW. Nucl Acids Res. 2009
-* Tyekucheva, S. Genome Biology 2011
+* [Huang, DW. Nucl Acids Res. 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2615629/) (PlaRec2017: Gene Sets)
+* [Tyekucheva, S. Genome Biology 2011](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2011-12-10-r105) (PlaRec2017: GSEA)
 * Cline, MS. Nature Protocols. 2007
 * Huber, W. Nature Methods. 2015
 * 
