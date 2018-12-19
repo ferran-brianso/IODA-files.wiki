@@ -53,10 +53,31 @@ El calendari actual (a finals de desembre de 2018) passa per:
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
 
 # Main bibliographic references
-(Pendent d'actualització aquí)
+* Gomez-Cabrero, D. BMC Syst Biol. 2014
+* Lé Cao, K-A. Bioinformatics. 2009
+* Culhane, AC. BMC Bioinformatics. 2003
+* Meng, C. Briefings in Bioinformatics. 2016
+* Culhane, AC. Bioinformatics. 2005
+* Meng, C. bioRxiv. 2016
+* Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
+* 
+
 
 # Secondary references
-(Pendent d'actualització aquí)
+* Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002.
+* Cisek, K. Nephrol Dial Transplant. 2015
+* Wang, K. Expert Rev Proteomics. 2014
+* Wang, H. Front Med. 2014
+* Wanichthanarak, K. Biomark Insights. 2015
+* Wheelock, ÅM. Mol Biosyst. 2013
+* Ashburner, M. Nature Genetics. 2000
+* Busold, CH. Bioinformatics. 2005
+* de Tayrac, M. BMC Genomics 2009
+* Huang, DW. Nucl Acids Res. 2009
+* Tyekucheva, S. Genome Biology 2011
+* Cline, MS. Nature Protocols. 2007
+* Huber, W. Nature Methods. 2015
+* 
 
 # Scientific communications
 ## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
