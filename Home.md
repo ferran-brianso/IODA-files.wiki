@@ -53,10 +53,10 @@ El calendari actual (a finals de desembre de 2018) passa per:
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
 
 # Main bibliographic references (i d'on prové la cita)
-* Gomez-Cabrero, D. BMC Syst Biol. 2014 (PlaRec2017: need to improve IODA)
-* Lé Cao, K-A. Bioinformatics. 2009 (PlaRec2017: "novel" IODA approaches)
-* Culhane, AC. BMC Bioinformatics. 2003 (PlaRec2017: "novel" IODA approaches)
-* Meng, C. Briefings in Bioinformatics. 2016 (PlaRec2017: review of IODA approaches)
+* [Gomez-Cabrero, D. BMC Syst Biol. 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4101704/) (PlaRec2017: need to improve IODA)
+* [Lé Cao, K-A. Bioinformatics. 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781751/) (PlaRec2017: "novel" IODA approaches, integrOmics = mixOmics)
+* [Culhane, AC. BMC Bioinformatics. 2003](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-4-59) (PlaRec2017: "novel" IODA approaches, CIA)
+* [Meng, C. Briefings in Bioinformatics. 2016](https://academic.oup.com/bib/article/17/4/628/2240645) (PlaRec2017: review of IODA approaches)
 * [Busold, CH. Bioinformatics. 2005](https://academic.oup.com/bioinformatics/article/21/10/2424/208235) (PlaRec2017: Integrating GO)
 * Culhane, AC. Bioinformatics. 2005
 * Meng, C. bioRxiv. 2016
