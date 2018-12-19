@@ -65,9 +65,9 @@ El calendari actual (a finals de desembre de 2018) passa per:
 
 # Secondary references (i d'on prové la cita)
 * Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002 (PlaRec2017)
-* Cisek, K. Nephrol Dial Transplant. 2015 (PlaRec2017: exemple de discovery of biomarkers on diseases)
-* Wang, K. Expert Rev Proteomics. 2014 (PlaRec2017: exemple de discovery of biomarkers on diseases)
-* Wang, H. Front Med. 2014 (PlaRec2017: exemple de discovery of biomarkers on diseases)
+* Cisek, K. Nephrol Dial Transplant. 2015 (PlaRec2017: discovery biomarkers on diseases)
+* Wang, K. Expert Rev Proteomics. 2014 (PlaRec2017: discovery biomarkers on diseases)
+* Wang, H. Front Med. 2014 (PlaRec2017: discovery biomarkers on diseases)
 * Wanichthanarak, K. Biomark Insights. 2015 (PlaRec2017: need to improve IODA)
 * Wheelock, ÅM. Mol Biosyst. 2013 (PlaRec2017: "novel" IODA approaches)
 * Ashburner, M. Nature Genetics. 2000 (PlaRec2017: GO)
