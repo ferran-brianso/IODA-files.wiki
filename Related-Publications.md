@@ -1,0 +1,6 @@
+# Publications related with the project
+
+* CJ. Rodríguez-Hernández, S. Mateo-Lozano, M. García, C. Casalà, F. Briansó, N. Castrejón, E. Rodríguez, M. Sunol, AM. Carcaboso, C. Lavarino, J. Mora, and C. de Torres. 2016. _Cinacalcet inhibits neuroblastoma tumor growth and upregulates cancer-testis antigens._ Oncotarget, 7 (13):16112–16129, March 2016. ISSN 1949-2553. doi: 10.18632/oncotarget.7448.
+* F. Briansó, T. García-Berrocoso, J. Montaner, and A. Sánchez-Pla. 2017. _Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke._ In: Ainsbury E., Calle M., Cardis E., Einbeck J., Gómez G., Puig P. (eds) Extended Abstracts Fall 2015. Trends in Mathematics, vol 7. Birkhäuser, Cham
+* S. Rodriguez-Fernandez, I. Pujol-Autonell, F. Briansó, D. Perna-Barrull, M. Cano-Sarabia, S. Garcia-Jimeno, A. Villalba, A. Sanchez, E. Aguilera, F. Vázquez, J. Verdaguer, D. Maspoch, and M. Vives-Pi. (Submitted) _Antigen-specific liposomal nanotherapy drives immunoregulation in human type 1 diabetes._
+* 
