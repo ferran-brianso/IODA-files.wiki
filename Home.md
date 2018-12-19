@@ -52,7 +52,7 @@ El calendari actual (a finals de desembre de 2018) passa per:
 - Amb quins criteris mapegem elements que no són pròpiament gens _sensu stricto_ (prots, miRNAs, metabolits...) a gens?
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
 
-# Main bibliographic references (i d'on prové la cita)
+# Bibliographic references
 see [[References]]
 
 # Related publications
