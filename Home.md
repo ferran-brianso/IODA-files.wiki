@@ -78,11 +78,12 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Huber, W. Nature Methods. 2015
 * 
 
-# Scientific communications
-## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
-
 # Related publications
-## [Publications](https://github.com/ferran-brianso/IODA/wiki/Related-Publications)
+## [Publications](https://github.com/ferran-brianso/IODA/wiki/Publications)
+
+# Scientific communications
+## [Communications](https://github.com/ferran-brianso/IODA/wiki/Communications)
+
 
 # Altres enllaços d'interès
 
