@@ -56,7 +56,8 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Gomez-Cabrero, D. BMC Syst Biol. 2014 (PlaRec2017: need to improve IODA)
 * Lé Cao, K-A. Bioinformatics. 2009 (PlaRec2017: "novel" IODA approaches)
 * Culhane, AC. BMC Bioinformatics. 2003 (PlaRec2017: "novel" IODA approaches)
-* Meng, C. Briefings in Bioinformatics. 2016 (PlaRec2017: "novel" IODA approaches)
+* Meng, C. Briefings in Bioinformatics. 2016 (PlaRec2017: review of IODA approaches)
+* [Busold, CH. Bioinformatics. 2005](https://academic.oup.com/bioinformatics/article/21/10/2424/208235) (PlaRec2017: Integrating GO)
 * Culhane, AC. Bioinformatics. 2005
 * Meng, C. bioRxiv. 2016
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
@@ -69,8 +70,7 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Wang, H. Front Med. 2014 (PlaRec2017: exemple de discovery of biomarkers on diseases)
 * Wanichthanarak, K. Biomark Insights. 2015 (PlaRec2017: need to improve IODA)
 * Wheelock, ÅM. Mol Biosyst. 2013 (PlaRec2017: "novel" IODA approaches)
-* Ashburner, M. Nature Genetics. 2000
-* Busold, CH. Bioinformatics. 2005
+* Ashburner, M. Nature Genetics. 2000 (PlaRec2017: GO)
 * de Tayrac, M. BMC Genomics 2009
 * Huang, DW. Nucl Acids Res. 2009
 * Tyekucheva, S. Genome Biology 2011
