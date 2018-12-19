@@ -1,7 +1,20 @@
-# Poster presentation at XXIX International Biometrics Conference, Barcelona 2018
+# Poster presentation at XXVIII International Biometrics Conference 2016
+## _Multivariate Methods for the Integrative Analysis of Transcriptomics and Proteomic Data in a Study on Ischemic Stroke._
 
-## Addition of biological knowledge to the integrative analysis of multi-omics data in the characterization of brain tissue after ischemic stroke.
+# Poster presentation at the 15th European Conference on Computational Biology ECCB 2016
+## _Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke._
 
+# Poster presentation at X Simposi de Neurobiologia de la Societat Catalana de Biologia 2016
+## _Exploring brain gene expression changes following ischemic stroke through microarrays._
+
+# Short talk at 28th Symposium on Cerebral Blood Flow, Metabolism and Function 2017
+## _Perivascular macrophages attract neutrophils to the brain after ischemia._
+
+# Poster presentation at 28th Symposium on Cerebral Blood Flow, Metabolism and Function 2017
+## _Integrative analysis of transcriptomics and proteomics data for the molecular characterization of human brain after ischemic stroke._
+
+# Poster presentation at XXIX International Biometrics Conference 2018
+## _Addition of biological knowledge to the integrative analysis of multi-omics data in the characterization of brain tissue after ischemic stroke._
 ## ABSTRACT: 
 Research in biomedicine has the main goal to identify the components that characterize the functioning, or the miss-functioning, of living organisms. Understanding the relationship between these components (genes, proteins and other features), is a key step in order to gain a deeper knowledge on how they work in the biological systems. The integrative analysis of data coming from the distinct currently available omics technologies is nowadays a commonly used approach to achieve that goal. However, despite some recent efforts, there is not yet a unified definition of the omics data integration concept, nor any complete taxonomy of related methodologies (Gomez-Cabrero 2014). Several tools (Berger 2014), mainly based on dimension reduction techniques (Culhane 2016) and/or network analyses (Mitra 2013), but also machine learning (Zhou 2011) and literature mining methods (Tsoi 2017), have been adapted to the omics challenge. Some recent approaches, such as the ones published in Guthke 2015 or derived from Horvath 2005, for gene regulatory networks, and Gholami 2016 for gene set integrative analysis, have focused on the addition of biological knowledge, but there is still a lack of methods able to properly integrate the massive multi-omics data with the knowledge gathered in biological annotation data bases, in such a way that the representation of results could be easy to understand from the point of view of clinical and biomedical researchers. To address this demand, in the work presented here, the base
 idea proposed by Busold et al. in 2005, of expanding the omics data matrices with the annotations from biological data bases, such as Gene Ontology (GO Consortium 2017) or KEGG pathways (Kanehisha 2000), have been extended and combined with some other integrative analysis and visualization tools, most of them available as R and Bioconductor packages (R Core Team 2017 and Huber 2015). More concretely, we extended and weighted protein and gene expression data matrices, coming from samples of patients who suffered ischemic stroke, collected by the Neurovascular Diseases Lab at Vall d’Hebron Research Institute, with the aim to integrate expression data and annotated knowledge from both sources, and obtain a better understanding of the biological differences between infarcted and healthy contra-lateral brain areas.
