@@ -52,23 +52,23 @@ El calendari actual (a finals de desembre de 2018) passa per:
 - Amb quins criteris mapegem elements que no són pròpiament gens _sensu stricto_ (prots, miRNAs, metabolits...) a gens?
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
 
-# Main bibliographic references
-* Gomez-Cabrero, D. BMC Syst Biol. 2014
-* Lé Cao, K-A. Bioinformatics. 2009
-* Culhane, AC. BMC Bioinformatics. 2003
-* Meng, C. Briefings in Bioinformatics. 2016
+# Main bibliographic references (i d'on prové la cita)
+* Gomez-Cabrero, D. BMC Syst Biol. 2014 (PlaRec2017: need to improve IODA)
+* Lé Cao, K-A. Bioinformatics. 2009 (PlaRec2017: "novel" IODA approaches)
+* Culhane, AC. BMC Bioinformatics. 2003 (PlaRec2017: "novel" IODA approaches)
+* Meng, C. Briefings in Bioinformatics. 2016 (PlaRec2017: "novel" IODA approaches)
 * Culhane, AC. Bioinformatics. 2005
 * Meng, C. bioRxiv. 2016
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 * 
 
-# Secondary references
-* Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002.
-* Cisek, K. Nephrol Dial Transplant. 2015
-* Wang, K. Expert Rev Proteomics. 2014
-* Wang, H. Front Med. 2014
-* Wanichthanarak, K. Biomark Insights. 2015
-* Wheelock, ÅM. Mol Biosyst. 2013
+# Secondary references (i d'on prové la cita)
+* Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002 (PlaRec2017)
+* Cisek, K. Nephrol Dial Transplant. 2015 (PlaRec2017: exemple de discovery of biomarkers on diseases)
+* Wang, K. Expert Rev Proteomics. 2014 (PlaRec2017: exemple de discovery of biomarkers on diseases)
+* Wang, H. Front Med. 2014 (PlaRec2017: exemple de discovery of biomarkers on diseases)
+* Wanichthanarak, K. Biomark Insights. 2015 (PlaRec2017: need to improve IODA)
+* Wheelock, ÅM. Mol Biosyst. 2013 (PlaRec2017: "novel" IODA approaches)
 * Ashburner, M. Nature Genetics. 2000
 * Busold, CH. Bioinformatics. 2005
 * de Tayrac, M. BMC Genomics 2009
