@@ -79,10 +79,10 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * 
 
 # Related publications
-## [Publications](https://github.com/ferran-brianso/IODA/wiki/Publications)
+## see [Publications](https://github.com/ferran-brianso/IODA/wiki/Publications)
 
 # Scientific communications
-## [Communications](https://github.com/ferran-brianso/IODA/wiki/Communications)
+## see [Communications](https://github.com/ferran-brianso/IODA/wiki/Communications)
 
 
 # Altres enllaços d'interès
