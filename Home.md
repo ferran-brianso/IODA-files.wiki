@@ -82,7 +82,7 @@ El calendari actual (a finals de desembre de 2018) passa per:
 ## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
 
 # Related publications
-## Pàgina de publicacions
+## [Publications](https://github.com/ferran-brianso/IODA/wiki/Related-Publications)
 
 # Altres enllaços d'interès
 
