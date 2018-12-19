@@ -62,7 +62,6 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 * 
 
-
 # Secondary references
 * Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002.
 * Cisek, K. Nephrol Dial Transplant. 2015
@@ -81,6 +80,9 @@ El calendari actual (a finals de desembre de 2018) passa per:
 
 # Scientific communications
 ## [IBC2018](https://github.com/ferran-brianso/IODA/wiki/IBC2018)
+
+# Related publications
+## Pàgina de publicacions
 
 # Altres enllaços d'interès
 
