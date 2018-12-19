@@ -12,11 +12,6 @@ En principi, redactarem en anglès tot allò que formi part dels detalls de la m
 Prioritzarem posar la informació en apartats i subapartats ben definits, tipus wiki, per tal de poder-hi accedir i fer-los servir després
 de forma modular i pràctica.
 
-# Calendari i terminis importants
-El calendari actual (a mitjans de desembre de 2018) passa per completar les tasques relatives a la realització de l'anàlisi integrativa (amb i sense incorporació de info biològica) abans d'acabar 2018.
-
-La resta de terminis previstos els apuntaré en forma de diagrama (que serà versió actualitzada del que es va entregar al document de projecte de tesi).
-
 # Thesis objectives
 1. To make an empirical comparison of some of the currently available dimension reduction techniques applied for the integration of omics data, focused on their ability to include biological annotations,
 2. To develop methods and workflows able to apply these techniques, focusing on the matching of distinct omics datasets relying on biological knowledge,
@@ -26,7 +21,27 @@ La resta de terminis previstos els apuntaré en forma de diagrama (que serà ver
 _All these objectives are in agreement with the tasks defined within a project partially supported by Grant MTM2015-64465-C2-1-R (MINECO/FEDER) from the Ministerio de Economía y Competitividad (Spain), to which the PhD Thesis proposed here is related._
 
 # Working plan
-(Pendent d'actualització aquí)
+Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
+
+## Main tasks/milestones
+* 2016-2017: Application of integrative multi-omics methods to the study of human brain samples within the VHIR's Ischemic Stroke project
+* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project
+* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results
+* 2018.Q3-2019-Q2: Development of new methods and/or workflows to improve the integration process
+* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application
+
+A data d'avui (finals Desembre 2018) tenim:
+* 2016-2017: Application of integrative multi-omics methods to the study of human brain samples within the VHIR's Ischemic Stroke project
+* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project
+* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results
+* 2018.Q3-2019-Q2: Development of new methods and/or workflows to improve the integration process
+* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application
+
+
+## Terminis inmediats
+El calendari actual (a mitjans de desembre de 2018) passa per completar les tasques relatives a la realització de l'anàlisi integrativa (amb i sense incorporació de info biològica) abans d'acabar 2018.
+
+La resta de terminis previstos els apuntaré en forma de diagrama (que serà versió actualitzada del que es va entregar al document de projecte de tesi).
 
 # Conceptes basics:
 - En quins punts utilitzem la info bio? early or late integration?
