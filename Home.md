@@ -71,7 +71,7 @@ El calendari actual (a finals de desembre de 2018) passa per:
 * Wanichthanarak, K. Biomark Insights. 2015 (PlaRec2017: need to improve IODA)
 * Wheelock, ÅM. Mol Biosyst. 2013 (PlaRec2017: "novel" IODA approaches)
 * Ashburner, M. Nature Genetics. 2000 (PlaRec2017: GO)
-* de Tayrac, M. BMC Genomics 2009
+* [de Tayrac, M. BMC Genomics 2009](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-10-32) (PlaRec2017: MFA)
 * Huang, DW. Nucl Acids Res. 2009
 * Tyekucheva, S. Genome Biology 2011
 * Cline, MS. Nature Protocols. 2007
