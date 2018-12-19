@@ -37,11 +37,13 @@ A data d'avui (finals Desembre 2018) tenim:
 * 2018.Q3-2019-Q3: Development of new methods and/or workflows to improve the integration process **ONGOING (incorporar coneix bio via expanded matrix...). Aquest punt i l'anterior donaran lloc a un article (el principal, de tipus bioinfo)**
 * 2019.Q1-2019.Q4: Implementation of R packages and a web-based application **PENDENT. Serà l'article de tipus tècnic.**
 
-
 ## Terminis inmediats
-El calendari actual (a mitjans de desembre de 2018) passa per completar les tasques relatives a la realització de l'anàlisi integrativa (amb i sense incorporació de info biològica) abans d'acabar 2018.
-
-La resta de terminis previstos els apuntaré en forma de diagrama (que serà versió actualitzada del que es va entregar al document de projecte de tesi).
+El calendari actual (a finals de desembre de 2018) passa per:
+* Repetir anàlisi de mostres humanes d'ictus. Per principis 2019.
+* Acabar anàlisi bàsic de 16, 30 i 100 mostres de TCGA.OV. Per 2019.Q1.
+* Incorporar coneix. biològic a l'anàlisi de TCGA.OV. Per 2019.Q2.
+* Concretar mètode/s de comparació de resultats.
+* ...
 
 # Conceptes basics:
 - En quins punts utilitzem la info bio? early or late integration?
@@ -49,9 +51,6 @@ La resta de terminis previstos els apuntaré en forma de diagrama (que serà ver
 - Quins criteris apliquem per afegir info biològica a les llistes de gens?
 - Amb quins criteris mapegem elements que no són pròpiament gens _sensu stricto_ (prots, miRNAs, metabolits...) a gens?
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
-
-# Main steps
-(Pendent d'actualització aquí)
 
 # Main bibliographic references
 (Pendent d'actualització aquí)
