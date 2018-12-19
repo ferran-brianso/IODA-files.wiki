@@ -31,7 +31,7 @@ Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasq
 * 2019.Q1-2019.Q4: Implementation of R packages and a web-based application
 
 A data d'avui (finals Desembre 2018) tenim:
-* 2016-2017: Application of integrative multi-omics methods to the study of human brain samples within the VHIR's Ischemic Stroke project
+* 2016-2017: Application of integrative multi-omics methods to... Ischemic Stroke project. FET (falta repetir anàlisi amb darrers criteris i llistes que la Tere em passarà). Previst per 2019.Q1. Donarà lloc a un article (...
 * 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project
 * 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results
 * 2018.Q3-2019-Q2: Development of new methods and/or workflows to improve the integration process
