@@ -1,6 +1,6 @@
 Welcome to the IODA wiki!
 
-# IODA
+# IODA (= Integrative Omics Data Analysis)
 Personal repository of my PhD Thesis project about Integrative Omics Data Analysis
 
 ## Propòsit del present repositori
