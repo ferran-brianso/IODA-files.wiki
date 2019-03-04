@@ -1,7 +1,7 @@
 Welcome to the IODA wiki!
 
-# IODA (= Integrative Omics Data Analysis)
-Personal repository of my PhD Thesis project about Integrative Omics Data Analysis
+# IODA
+Personal repository of my PhD Thesis project about **Integrative Omics Data Analysis**
 
 ## Propòsit del present repositori
 Repositori creat per reunir/controlar/resumir la informació relativa al meu projecte de tesi doctoral sobre la _incorporació d'informació biològica per l'anàlisi integratiu de dades òmiques_. Aquesta tesi s'està duent a terme, des de finals de 2016, dins del **Programa de Doctorat en Biomedicina de la Universitat de Barcelona**, sota la direcció del Dr. Alex Sánchez Pla, del **Departament de Genètica, Microbiologia i Estadística**, concretament a l'**àrea de Bioinformàtica (línia de recerca en Estadística en Bioinformàtica)**.
