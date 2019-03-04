@@ -22,4 +22,4 @@
 * [Tyekucheva, S. Genome Biology 2011](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2011-12-10-r105) (PlaRec2017: GSEA)
 * Cline, MS. Nature Protocols. 2007
 * Huber, W. Nature Methods. 2015
-* 
+* Vasaikar S., Straub P., Wang J., Zhang B. LinkedOmics: analyzing multi-omics data within and across 32 cancer types. Nucleic Acids Research, gkx1090, 2017 https://doi.org/10.1093/nar/gkx1090
