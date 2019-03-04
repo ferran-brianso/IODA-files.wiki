@@ -64,6 +64,11 @@ see [[Communications]]
 
 # Altres enllaços d'interès
 
+
+Dades de càncer (TCGA...) preparades ja en format matriu... [http://linkedomics.org/login.php]
+En concret, podem fer servir dades de [http://linkedomics.org/data_download/TCGA-OV/]
+
+
 Aquest curs veig q al capítol 5 apareix l’AFM i parla de la idea de ponderar grups. Típicament es fa amb els valors propis però podríem veure si es fàcil fer-ho amb la informació biològica
 [http://factominer.free.fr/course/MOOC.html](http://factominer.free.fr/course/MOOC.html)
 
