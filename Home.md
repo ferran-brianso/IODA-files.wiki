@@ -48,10 +48,16 @@ El calendari actual (a principis de març de 2019) passa per:
 
 # Conceptes basics:
 - En quins punts utilitzem la info bio? early or late integration?
-- Com mesurem l'aportació d'aquesta info integrada?
 - Quins criteris apliquem per afegir info biològica a les llistes de gens?
+-  " Expandir amb totes les GO anotades a la llista de gens de cada mostra 
+-  " Expandir amb les categories GO enriquides per malaltia/pathway
+-  " Valor (w i 1-w) de ponderació per a cada matriu d'anotacions, a partir de similaritat semàntica. Sobre K GO categories enriquides respecte a la malaltia/pathway d'interès.
+- Val la pena comparar les matrius d'anotacions corresponents (GOProfiles, Similaritat semàntica)
 - Amb quins criteris mapegem elements que no són pròpiament gens _sensu stricto_ (prots, miRNAs, metabolits...) a gens?
+- Com mesurem l'aportació d'aquesta info integrada?
+-  " Tenim grups més clars (sample-focused)? Tenim millors biomarcadors (feature-focused)? 
 - Com representem gràficament els resultats de la integració, de forma que ens permeti visualitzar-ne els efectes?
+- 
 
 # Bibliographic references
 see [[References]]
