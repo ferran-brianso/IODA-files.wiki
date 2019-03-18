@@ -11,6 +11,8 @@
 # Prioritàries per llegir
 * **A Selective Review of Multi-Level Omics Data Integration Using Variable Selection.** [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
 * **Integrative analysis of multi-omics data for identifying multi-markers for diagnosing pancreatic cancer.** [Kwon MS. BMC Genomics. 2015](https://www.ncbi.nlm.nih.gov/pubmed/26328610)
+* **Integrating human omics data to prioritize candidate genes.** [Chen Y. BMC Med Genomics. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24344781)
+* **Knowledge boosting: a graph-based integration approach with multi-omics data and genomic knowledge for cancer clinical outcome prediction.** [Kim D. J Am Med Inform Assoc. 2015](https://www.ncbi.nlm.nih.gov/pubmed/25002459)
 * **Gene expression trends and protein features effectively complement each other in gene function prediction.** [Wabnik K. Bioinformatics. 2009](https://www.ncbi.nlm.nih.gov/pubmed/19050035)
 * A review on machine learning principles for multi-view biological data integration. [Li Y. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28011753)
 * **From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology.** [Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
@@ -41,5 +43,6 @@
 * Integrative clustering of multi-level omics data for disease subtype discovery using sequential double regularization. [Kim S. Bioistatistics. 2017](https://www.ncbi.nlm.nih.gov/pubmed/27549122)
 * Sparse integrative clustering of multiple omics data sets. [Shen R. Ann Appl Stat. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24587839)
 * MODMatcher: multi-omics data matcher for integrative genomic analysis. [Yoo S. PLoS Comput Biol. 2014](https://www.ncbi.nlm.nih.gov/pubmed/25122495)
-
+* A modular framework for gene set analysis integrating multilevel omics data. [Sass S. Nucleic Acids Res. 2013](https://www.ncbi.nlm.nih.gov/pubmed/23975194)
+* BisoGenet: a new tool for gene network building, visualization and analysis. [Martin A. BMC Bioinformatics. 2010](https://www.ncbi.nlm.nih.gov/pubmed/20163717)
 
