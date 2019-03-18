@@ -9,6 +9,7 @@
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 
 # Prioritàries per llegir
+* A Selective Review of Multi-Level Omics Data Integration Using Variable Selection. [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
 * A review on machine learning principles for multi-view biological data integration. [Li Y. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28011753)
 * From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology. [Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
 * Integrative analysis of human omics data using biomolecular networks. [Robinson, JL. Mol Biosyst. 2016](https://www.ncbi.nlm.nih.gov/pubmed/27510223)
