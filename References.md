@@ -9,6 +9,7 @@
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 
 # Prioritàries per llegir
+* Veure Cavill et al. 2015.
 * **A Selective Review of Multi-Level Omics Data Integration Using Variable Selection.** [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
 * **Integrating human omics data to prioritize candidate genes.** [Chen Y. BMC Med Genomics. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24344781)
 * Knowledge boosting: a graph-based integration approach with multi-omics data and genomic knowledge for cancer clinical outcome prediction. [Kim D. J Am Med Inform Assoc. 2015](https://www.ncbi.nlm.nih.gov/pubmed/25002459)
