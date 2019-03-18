@@ -11,11 +11,11 @@
 # Prioritàries per llegir
 * **A Selective Review of Multi-Level Omics Data Integration Using Variable Selection.** [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
 * **Integrating human omics data to prioritize candidate genes.** [Chen Y. BMC Med Genomics. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24344781)
-* **Knowledge boosting: a graph-based integration approach with multi-omics data and genomic knowledge for cancer clinical outcome prediction.** [Kim D. J Am Med Inform Assoc. 2015](https://www.ncbi.nlm.nih.gov/pubmed/25002459)
 * **Gene expression trends and protein features effectively complement each other in gene function prediction.** [Wabnik K. Bioinformatics. 2009](https://www.ncbi.nlm.nih.gov/pubmed/19050035)
+* Knowledge boosting: a graph-based integration approach with multi-omics data and genomic knowledge for cancer clinical outcome prediction. [Kim D. J Am Med Inform Assoc. 2015](https://www.ncbi.nlm.nih.gov/pubmed/25002459)
 * Integrative analysis of multi-omics data for identifying multi-markers for diagnosing pancreatic cancer. [Kwon MS. BMC Genomics. 2015](https://www.ncbi.nlm.nih.gov/pubmed/26328610)
 * A review on machine learning principles for multi-view biological data integration. [Li Y. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28011753)
-* **From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology.** [Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
+* From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology. [Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
 * Integrative analysis of human omics data using biomolecular networks. [Robinson, JL. Mol Biosyst. 2016](https://www.ncbi.nlm.nih.gov/pubmed/27510223)
 * Integrative Analysis of Multi-omics Data for Discovery and Functional Studies of Complex Human Diseases. [Sun, YV. Adv Genet. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26915271)
 * An integrative systems biology approach for precision medicine in diabetic kidney disease. [Mulder S. Diabetes Obes Metab. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30294956)
