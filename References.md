@@ -35,3 +35,7 @@
 * Integrative methods for analyzing big data in precision medicine. [Gligorijević V. Proteomics. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26677817)
 * Machine Learning and Integrative Analysis of Biomedical Big Data. [Mirza B. Genes. 2019](https://www.ncbi.nlm.nih.gov/pubmed/30696086)
 * Integrative Genomics of Chronic Obstructive Pulmonary Disease. [Hobbs, BD. Biochem Biophys Res Commun. 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4172635/)
+* Fast dimension reduction and integrative clustering of multi-omics data using low-rank approximation: application to cancer molecular classification.[WU D. BMC Genomics. 2015](https://www.ncbi.nlm.nih.gov/pubmed/26626453)
+* Integrative clustering of multi-level omics data for disease subtype discovery using sequential double regularization. [Kim S. Bioistatistics. 2017](https://www.ncbi.nlm.nih.gov/pubmed/27549122)
+* Sparse integrative clustering of multiple omics data sets. [Shen R. Ann Appl Stat. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24587839)
+
