@@ -10,13 +10,15 @@
 
 # Prioritàries per llegir
 * **A Selective Review of Multi-Level Omics Data Integration Using Variable Selection.** [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
+* **Integrative analysis of multi-omics data for identifying multi-markers for diagnosing pancreatic cancer.** [Kwon MS. BMC Genomics. 2015](https://www.ncbi.nlm.nih.gov/pubmed/26328610)
+* **Gene expression trends and protein features effectively complement each other in gene function prediction.** [Wabnik K. Bioinformatics. 2009](https://www.ncbi.nlm.nih.gov/pubmed/19050035)
 * A review on machine learning principles for multi-view biological data integration. [Li Y. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28011753)
 * **From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology.** [Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
 * Integrative analysis of human omics data using biomolecular networks. [Robinson, JL. Mol Biosyst. 2016](https://www.ncbi.nlm.nih.gov/pubmed/27510223)
 * Integrative Analysis of Multi-omics Data for Discovery and Functional Studies of Complex Human Diseases. [Sun, YV. Adv Genet. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26915271)
 * An integrative systems biology approach for precision medicine in diabetic kidney disease. [Mulder S. Diabetes Obes Metab. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30294956)
 * Min-redundancy and max-relevance multi-view feature selection for predicting ovarian cancer survival using multi-omics data. [El-Manzalawy Y. BMC Med Genomics. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30255801)
-
+* A fully Bayesian latent variable model for integrative clustering analysis of multi-type omics data. [Mo Q. Biostatistics. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28541380)
 
 # Secondary references (i d'on prové la cita)
 * Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002 (PlaRec2017)
@@ -38,4 +40,6 @@
 * Fast dimension reduction and integrative clustering of multi-omics data using low-rank approximation: application to cancer molecular classification.[WU D. BMC Genomics. 2015](https://www.ncbi.nlm.nih.gov/pubmed/26626453)
 * Integrative clustering of multi-level omics data for disease subtype discovery using sequential double regularization. [Kim S. Bioistatistics. 2017](https://www.ncbi.nlm.nih.gov/pubmed/27549122)
 * Sparse integrative clustering of multiple omics data sets. [Shen R. Ann Appl Stat. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24587839)
+* MODMatcher: multi-omics data matcher for integrative genomic analysis. [Yoo S. PLoS Comput Biol. 2014](https://www.ncbi.nlm.nih.gov/pubmed/25122495)
+
 
