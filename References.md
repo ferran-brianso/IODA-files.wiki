@@ -15,6 +15,7 @@
 * Integrative analysis of human omics data using biomolecular networks. [Robinson, JL. Mol Biosyst. 2016](https://www.ncbi.nlm.nih.gov/pubmed/27510223)
 * Integrative Analysis of Multi-omics Data for Discovery and Functional Studies of Complex Human Diseases. [Sun, YV. Adv Genet. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26915271)
 * An integrative systems biology approach for precision medicine in diabetic kidney disease. [Mulder S. Diabetes Obes Metab. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30294956)
+* Min-redundancy and max-relevance multi-view feature selection for predicting ovarian cancer survival using multi-omics data. [El-Manzalawy Y. BMC Med Genomics. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30255801)
 
 
 # Secondary references (i d'on prové la cita)
