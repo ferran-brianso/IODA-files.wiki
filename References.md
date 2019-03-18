@@ -7,7 +7,14 @@
 * Culhane, AC. Bioinformatics. 2005
 * Meng, C. bioRxiv. 2016
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
-* 
+
+# Prioritàries per llegir
+* A review on machine learning principles for multi-view biological data integration. [Li Y. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/28011753)
+* From Single Level Analysis to Multi-Omics Integrative Approaches: A Powerful Strategy towards the Precision Oncology.[Gallo Cantafio, ME. High Throughput. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30373182)
+* Integrative analysis of human omics data using biomolecular networks. [Robinson, JL. Mol Biosyst. 2016](https://www.ncbi.nlm.nih.gov/pubmed/27510223)
+* Integrative Analysis of Multi-omics Data for Discovery and Functional Studies of Complex Human Diseases. [Sun, YV. Adv Genet. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26915271)
+* An integrative systems biology approach for precision medicine in diabetic kidney disease. [Mulder S. Diabetes Obes Metab. 2018](https://www.ncbi.nlm.nih.gov/pubmed/30294956)
+
 
 # Secondary references (i d'on prové la cita)
 * Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002 (PlaRec2017)
@@ -23,3 +30,5 @@
 * Cline, MS. Nature Protocols. 2007
 * Huber, W. Nature Methods. 2015
 * Vasaikar S., Straub P., Wang J., Zhang B. LinkedOmics: analyzing multi-omics data within and across 32 cancer types. Nucleic Acids Research, gkx1090, 2017 https://doi.org/10.1093/nar/gkx1090
+* Integrative methods for analyzing big data in precision medicine. [Gligorijević V. Proteomics. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26677817)
+* Machine Learning and Integrative Analysis of Biomedical Big Data. [Mirza B. Genes. 2019](https://www.ncbi.nlm.nih.gov/pubmed/30696086)
