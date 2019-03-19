@@ -28,6 +28,8 @@ García-Berrocoso T, Goicoechea L, Simats A, Briansó F, Gonzalo R, Martínez-Sa
 # Poster presentation at 28th Symposium on Cerebral Blood Flow, Metabolism and Function. Apr 2017
 ## _Integrative analysis of transcriptomics and proteomics data for the molecular characterization of human brain after ischemic stroke._
 García-Berrocoso T, Briansó F, Simats A, Llombart V, Hainard A, Sanchez JC, Sánchez-Pla A, Montaner J.
+### ABSTRACT:
+Ischemic stroke is a complex neurovascular disease that ranks as a leading cause of death and disability worldwide. While at vascular level the treatment of stroke is rapidly progressing to benefit more patients, the use of neuroprotectant drugs to avoid infarct growth has not succeeded yet. To understand better the pathophysiology of stroke and how to fight to reduce those dramatic outcomes by new therapeutic strategies, many molecular and signaling pathways have been studied in ischemic brains. Even some first massive approaches, at least in brain proteomics, have been already conducted to find these molecular changes. However a broad analysis of gene expression changes in human brain after stroke has not been conducted so far. Our aim was to identify and to verify molecular changes at brain level, to combine multiple omics analyses and to interpret the results in a biological context to give a deep understanding of this pathology.
 
 ***
 
