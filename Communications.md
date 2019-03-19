@@ -2,7 +2,6 @@
 # Poster presentation at XXVIII International Biometrics Conference. Victoria, Canada. Jul 2016
 ## _Multivariate Methods for the Integrative Analysis of Transcriptomics and Proteomic Data in a Study on Ischemic Stroke._
 
-
 ***
 
 # Poster presentation at the 15th European Conference on Computational Biology ECCB. The Hague, Netherlands. Sep 2016
@@ -22,7 +21,7 @@ García-Berrocoso T, Goicoechea L, Simats A, Briansó F, Gonzalo R, Martínez-Sa
 
 # Short talk at 28th Symposium on Cerebral Blood Flow, Metabolism and Function. Apr 2017
 ## _Perivascular macrophages attract neutrophils to the brain after ischemia._
-
+Pedragosa J, Salas-Pérdomo A, Gallizioli M, Cugota R, Briansó F, Pérez-Asensio F, Gieryng A, Kaminska B, Miró-Mur F, Planas AM.
 ***
 
 # Poster presentation at 28th Symposium on Cerebral Blood Flow, Metabolism and Function. Apr 2017
