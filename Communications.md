@@ -8,6 +8,9 @@
 # Poster presentation at the 15th European Conference on Computational Biology ECCB. The Hague, Netherlands. Sep 2016
 ## _Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke._
 Briansó F, García-Berrocoso T, Simats A, Montaner J, Sánchez-Pla A.
+### ABSTRACT:
+In this project, protein and gene expression values obtained from human brain tissue samples –collected by the Neurovascular Diseases Laboratory at Vall d’Hebron Research Institute– have been analysed independently, using standard bioinformatics protocols, to select features separating areas affected and non-affected by ischemic stroke. From the resulting lists of selected features, two distinct approaches for projectionbased multivariate analysis have been applied to characterize the groups. The first approach used Regularized Canonical Correlation Analysis (RCCA), with the R miXomics package, to provide a visualization of individual relationships between features. The second approach used Multiple Coinertia Analysis (MCIA) and Gene Set Analysis, with the made4 and mogsa R packages, for presenting samples, features
+and its associated biological information –annotations to the Gene Ontology database– in a common projection space. Both approaches could be combined to show distinct but complementary aspects of relations between genes and proteins, with the aim to improve the knowledge extracted from the multi-omics analysis, in order to finally obtain a better understanding of the biological processes related with ischemic stroke.
 
 ***
 
