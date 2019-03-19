@@ -7,6 +7,7 @@
 
 # Poster presentation at the 15th European Conference on Computational Biology ECCB. The Hague, Netherlands. Sep 2016
 ## _Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke._
+Briansó F, García-Berrocoso T, Simats A, Montaner J, Sánchez-Pla A.
 
 ***
 
