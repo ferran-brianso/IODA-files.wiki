@@ -4,13 +4,14 @@
 
 ***
 
-# Poster presentation at the 15th European Conference on Computational Biology ECCB. Sep 2016
+# Poster presentation at the 15th European Conference on Computational Biology ECCB. The Hague, Netherlands. Sep 2016
 ## _Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke._
 
 ***
 
 # Poster presentation at X Simposi de Neurobiologia de la Societat Catalana de Biologia. Oct 2016
 ## _Exploring brain gene expression changes following ischemic stroke through microarrays._
+García-Berrocoso T, Goicoechea L, Simats A, Briansó F, Gonzalo R, Martínez-Saez E, Moliné T, Sánchez-Pla A, Montaner J.
 
 ***
 
@@ -21,6 +22,13 @@
 
 # Poster presentation at 28th Symposium on Cerebral Blood Flow, Metabolism and Function. Apr 2017
 ## _Integrative analysis of transcriptomics and proteomics data for the molecular characterization of human brain after ischemic stroke._
+García-Berrocoso T, Briansó F, Simats A, Llombart V, Hainard A, Sanchez JC, Sánchez-Pla A, Montaner J.
+
+***
+
+# Poster presentation at 4th European Stroke Organisation Conference. Gothenburg, Sweden. May 2018
+## _Multi-omics analysis to characterize human brain ischemia: An integromic approach to discover new biomarkers and potential neuroprotectant targets._
+García-Berrocoso T, Simats A, Briansó F, Ramiro L, Goicoechea L, Hainard A, Gonzalo R, Sanchez JC, Sánchez-Pla A, Montaner J.
 
 ***
 
