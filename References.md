@@ -9,6 +9,7 @@
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 
 # Prioritàries per llegir
+* **Comparison and evaluation of integrative methods for the analysis of multilevel omics data: a study based on simulated and experimental cancer data.** [Pucher MB. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/29688321)
 * **Transcriptomic and metabolomic data integration.** [Cavill R. Brief Bioinform. 2016](https://www.ncbi.nlm.nih.gov/pubmed/26467821)
 * **A Selective Review of Multi-Level Omics Data Integration Using Variable Selection.** [Wu C. High Throughput. 2019](https://www.mdpi.com/2571-5135/8/1/4)
 * **Integrating human omics data to prioritize candidate genes.** [Chen Y. BMC Med Genomics. 2013](https://www.ncbi.nlm.nih.gov/pubmed/24344781)
