@@ -38,11 +38,11 @@ A data d'avui (finals Desembre 2018) tenim:
 * 2019.Q1-2019.Q4: Implementation of R packages and a web-based application **PENDENT. Serà l'article de tipus tècnic.**
 
 ## Terminis inmediats
-El calendari actual (a principis de març de 2019) passa per:
-* PREPARAR INFORME DE SEGUIMENT ANUAL (o 2 anys?) PEL DIA 1 d'ABRIL
-* Repetir anàlisi de mostres humanes d'ictus. Per principis 2019 (acabant).
-* Acabar anàlisi bàsic de 16, 30 i 100 mostres de TCGA.OV. Per 2019.Q1. Fet, però sense dades GO.
-* Incorporar coneix. biològic a l'anàlisi de TCGA.OV. Per 2019.Q2. EN MARXA
+El calendari actual (a finals d'Abril de 2019) passa per:
+* PREPARAR INFORME DE SEGUIMENT ANUAL --> FET (presentat el dia 1 d'Abril)
+* Repetir anàlisi de mostres humanes d'ictus. (ACABO AQUESTA SETMANA)
+* Acabar anàlisi bàsic de 16, 30 i 100 mostres de TCGA.OV. Per 2019.Q1. Fet, però sense dades GO. (PREPARAR RESULTATS)
+* Incorporar coneix. biològic a l'anàlisi de TCGA.OV. Per 2019.Q2. (EN MARXA)
 * Concretar mètode/s de comparació de resultats.
 * ...
 
