@@ -20,7 +20,14 @@ de forma modular i pràctica.
 
 _All these objectives are in agreement with the tasks defined within a project partially supported by Grant MTM2015-64465-C2-1-R (MINECO/FEDER) from the Ministerio de Economía y Competitividad (Spain), to which the PhD Thesis proposed here is related._
 
-# Working plan
+# Current Tasks
+Tasques actuals en marxa a mitjans de 2020
+
+## 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA (FET, pendent penjar)
+## 2020-07-15: Expansió de dades de breast.TCGA 
+
+
+# Old Working plan
 Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
 
 ## Main tasks/milestones
