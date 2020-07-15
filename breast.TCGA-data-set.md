@@ -9,4 +9,5 @@ Simplement carreguem el paquet miXomics i el data set:
 `data("breast.TCGA")`
 
 Un cop carregades i revisades les dades, tenim 200 gens i 142 prots per a les mateixes 150 mostres.
-El problema ara és que, per afegir info biològica (GO annotations, KEGG pathways...) a les matrius, hem de mapejar primer les proteïnes a gens (o buscar anotació directa d'aquestes a les BBDD).
+Per afegir info biològica als gens no hi ha problema, ja que podem utilitzar la funció annFUN.org del paquet topGO per mapejar a GO terms a partir dels gene symbols. El problema però és amb les proteïnes, que hem de linkar primer a gens (o buscar anotació directa d'aquestes a GO a les BBDD).
+No identifico quins IDs són els de les prots del data set.
