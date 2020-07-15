@@ -23,14 +23,14 @@ _All these objectives are in agreement with the tasks defined within a project p
 # Current Tasks
 Tasques actuals en marxa a mitjans de 2020
 
+### 2020-07-15: Expansió de dades de breast.TCGA 
+Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
+* https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
+
 ### 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA
 FET. Veure scripts 
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_getDataWithTCGA2STAT_getLUSCdata.R
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_IODA_part2_miXomics_withLUSCdata.R
-
-### 2020-07-15: Expansió de dades de breast.TCGA 
-Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
-* https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
 
 # Old Working plan
 Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
