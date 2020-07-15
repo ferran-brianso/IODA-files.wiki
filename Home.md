@@ -24,7 +24,7 @@ _All these objectives are in agreement with the tasks defined within a project p
 Tasques actuals en marxa a mitjans de 2020
 
 ### 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA
-FET (pendent penjar)
+FET. Veure scripts 
 
 ### 2020-07-15: Expansió de dades de breast.TCGA 
 Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
