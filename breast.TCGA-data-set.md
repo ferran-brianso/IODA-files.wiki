@@ -9,7 +9,11 @@ Simplement carreguem el paquet miXomics i el data set:
 `data("breast.TCGA")`
 
 Un cop carregades i revisades les dades, tenim 200 gens i 142 prots per a les mateixes 150 mostres.
-Per afegir info biològica als gens no hi ha problema, ja que podem utilitzar la funció `annFUN.org` del paquet `topGO` per mapejar a GO terms a partir dels gene symbols. El problema però és amb les proteïnes, que hem de linkar primer a gens (o buscar anotació directa d'aquestes a GO a les BBDD).
+Per afegir info biològica als gens no hi ha problema, ja que podem utilitzar la funció `annFUN.org` del paquet `topGO` per mapejar a GO terms a partir dels gene symbols. Veure el següent script:
+
+* https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
+
+El problema però és amb les proteïnes, que hem de linkar primer a gens (o buscar anotació directa d'aquestes a GO a les BBDD).
 **Problema: No identifico quins IDs són els de les prots del data set.**
 
 [1] "14-3-3_epsilon"          "4E-BP1"                  "4E-BP1_pS65"            
