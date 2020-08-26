@@ -24,9 +24,9 @@ El problema però és amb les proteïnes, que hem de linkar primer a gens (o bus
 [139] "p53"                     "p70S6K"                  "p70S6K_pT389"           
 [142] "p90RSK_pT359_S363"      
 
-El que he fet és buscar, a mà, les correspondències entre aquests noms de prots i els seus gens, visitant [www.uniprot.org] i fent les cerques per humà allà.
+El que he fet és buscar, a mà, les correspondències entre aquests noms de prots i els seus gens, visitant [www.uniprot.org](www.uniprot.org) i fent les cerques per humà allà.
 
-El resultat té aquesta pinta (veure fitxer [prots_mapped.txt](prots_mapped.txt)):
+El resultat té aquesta pinta (veure fitxer [prots_mapped.txt](https://github.com/ferran-brianso/IODA/blob/master/prots_mapped.txt)):
 
 "14-3-3_epsilon"	YWHAE
 
