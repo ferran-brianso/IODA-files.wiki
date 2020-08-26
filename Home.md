@@ -26,6 +26,8 @@ Tasques actuals en marxa a mitjans de 2020
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 
+### 2020-08-26: Continuar amb l'expansió de les dades del TCGA
+
 ### 2020-07-15: Expansió de dades de breast.TCGA 
 Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
