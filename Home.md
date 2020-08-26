@@ -29,6 +29,7 @@ Tasques actuals en marxa a mitjans de 2020
 ### 2020-07-15: Expansió de dades de breast.TCGA 
 Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
+* veure script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
 
 ### 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA
 FET. Veure scripts 
