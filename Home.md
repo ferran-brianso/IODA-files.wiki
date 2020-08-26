@@ -23,6 +23,7 @@ _All these objectives are in agreement with the tasks defined within a project p
 # Current Tasks
 Tasques actuals en marxa a mitjans de 2020
 
+* Mesurar la similaritat semàntica de la info de les anotacions
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 
