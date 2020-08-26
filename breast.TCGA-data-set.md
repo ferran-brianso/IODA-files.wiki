@@ -29,18 +29,16 @@ El que he fet és buscar, a mà, les correspondències entre aquests noms de pro
 El resultat té aquesta pinta (veure fitxer ):
 
 "14-3-3_epsilon"	YWHAE
+
 "4E-BP1"	EIF4EBP1
+
 "53BP1"	TP53BP1
-"A-Raf_pS299"	ARAF
-"ACC1"	ACACA
-"ACC_pS79"	ACCB
+
 ... ...
-"eEF2K"	EEF2K
-"eIF4E"	EIF4E
-"mTOR"	MTOR
-"p27"	CDKN1B
-"p38_MAPK"	MAPK14
+
 "p53"	TP53
+
 "p70S6K"	RPS6KB1
+
 "p90RSK_pT359_S363"	RPS6KA1
 
