@@ -45,3 +45,5 @@ El resultat té aquesta pinta (veure fitxer [prots_mapped.txt](https://github.co
 Però sols hem pogut identificar amb certes garanties 111 de les 142 entrades (la majoria perquè eren repetides, i la resta per a no obtenir un resultat prou clar a UniProt.
 
 A partir d'aquí, veure com fem el procés amb l'script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
+
+![](https://github.com/ferran-brianso/IODA/blob/master/goProfiles.png)
