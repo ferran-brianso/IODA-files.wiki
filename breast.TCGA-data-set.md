@@ -46,4 +46,6 @@ Però sols hem pogut identificar amb certes garanties 111 de les 142 entrades (l
 
 A partir d'aquí, veure com fem el procés amb l'script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
 
+Obtenim una primera comparativa de les anotacions obtingudes a partir de les dades de cada data set amb el goProfiles:
+
 ![](https://github.com/ferran-brianso/IODA/blob/master/goProfiles.png)
