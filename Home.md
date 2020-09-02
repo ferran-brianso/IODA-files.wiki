@@ -29,6 +29,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 
+### 2020-09-02: Completada la part de mirar les anotacions des del punt de vista de goProfiles
+* veure script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
+
 ### 2020-08-26: Continuar amb l'expansió de les dades del TCGA
 
 ### 2020-07-15: Expansió de dades de breast.TCGA 
