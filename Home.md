@@ -48,7 +48,7 @@ FET. Veure scripts
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_getDataWithTCGA2STAT_getLUSCdata.R
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_IODA_part2_miXomics_withLUSCdata.R
 
-# Old Working plan
+#- Old Working plan
 Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
 
 ## Main tasks/milestones
