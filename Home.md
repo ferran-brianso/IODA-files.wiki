@@ -29,6 +29,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 
+### 2020-09-10: En marxa pipeline (mixomics+mogsa) amb les dades de breast.TCGA. 
+Farem l'anàlisi primer tal qual i després afegint les anotacions com a columnes annexes (expandides) a les mostres
+
 ### 2020-09-02: Completada la part de mirar les anotacions des del punt de vista de goProfiles
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
 * veure script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
