@@ -25,12 +25,13 @@ Tasques actuals en marxa a mitjans de 2020
 
 * Mesurar la similaritat semàntica de la info de les anotacions
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
-
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
+* Preparar data sets on la info biològica sigui molt semblant
 
 ### 2020-09-10: En marxa pipeline (mixomics+mogsa) amb les dades de breast.TCGA. 
-Farem l'anàlisi primer tal qual i després afegint les anotacions com a columnes annexes (expandides) a les mostres
+* Donem cop d'ull als resultats del GoProfiles: Revisar opció que fa test comparatiu per categoria.
+* Farem l'anàlisi integratiu primer tal qual i després afegint les anotacions com a columnes annexes (expandides) a les mostres.
 
 ### 2020-09-02: Completada la part de mirar les anotacions des del punt de vista de goProfiles
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
@@ -48,7 +49,7 @@ FET. Veure scripts
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_getDataWithTCGA2STAT_getLUSCdata.R
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_IODA_part2_miXomics_withLUSCdata.R
 
-#- Old Working plan
+# Old Working plan
 Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
 
 ## Main tasks/milestones
