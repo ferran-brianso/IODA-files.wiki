@@ -21,13 +21,16 @@ de forma modular i pràctica.
 _All these objectives are in agreement with the tasks defined within a project partially supported by Grant MTM2015-64465-C2-1-R (MINECO/FEDER) from the Ministerio de Economía y Competitividad (Spain), to which the PhD Thesis proposed here is related._
 
 # Current Tasks
-Tasques actuals en marxa a mitjans de 2020
+Tasques actuals en marxa a mitjans de 2020. **Primer llista d'idees pendents, seguida de la relació de dies en que ens hem reunit i el detall de la feina que s'ha anat fent**.
 
 * Mesurar la similaritat semàntica de la info de les anotacions
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
+
+### 2020-09-16: Completat anàlisi mixomics amb dades de 150 pacients TCGA.breast
+* No fem reunió, però vaig preparant resultats per a comparar-los dps amb els data sets anotats.
 
 ### 2020-09-10: En marxa pipeline (mixomics+mogsa) amb les dades de breast.TCGA. 
 * Donem cop d'ull als resultats del GoProfiles: Revisar opció que fa test comparatiu per categoria.
