@@ -52,31 +52,6 @@ FET. Veure scripts
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_getDataWithTCGA2STAT_getLUSCdata.R
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_IODA_part2_miXomics_withLUSCdata.R
 
-# Old Working plan
-Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
-
-## Main tasks/milestones
-* 2016-2017: Application of integrative multi-omics methods to the study of human brain samples within the VHIR's Ischemic Stroke project
-* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project
-* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results
-* 2018.Q3-2019-Q2: Development of new methods and/or workflows to improve the integration process
-* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application
-
-A data d'avui (finals Desembre 2018) tenim:
-* 2016-2017: Application of integrative multi-omics methods to... Ischemic Stroke project. **FET (falta repetir anàlisi amb darrers criteris i llistes que la Tere em passarà. Previst per 2019.Q1). Donarà lloc a un article (el de tipus biomèdic)**
-* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project **ONGOING. S'ha fet amb mostres d'OV (falta generar els PDFs d'informe amb el Sweave)**
-* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results **PENDENT (falta trobar mètode de comparació). Anem tard però no afecta massa la resta**
-* 2018.Q3-2019-Q3: Development of new methods and/or workflows to improve the integration process **ONGOING (incorporar coneix bio via expanded matrix...). Aquest punt i l'anterior donaran lloc a un article (el principal, de tipus bioinfo)**
-* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application **PENDENT. Serà l'article de tipus tècnic.**
-
-## Terminis inmediats
-El calendari actual (a finals d'Abril de 2019) passa per:
-* PREPARAR INFORME DE SEGUIMENT ANUAL --> FET (presentat el dia 1 d'Abril)
-* Repetir anàlisi de mostres humanes d'ictus. (ACABO AQUESTA SETMANA)
-* Acabar anàlisi bàsic de 16, 30 i 100 mostres de TCGA.OV. Per 2019.Q1. Fet, però sense dades GO. (PREPARAR RESULTATS)
-* Incorporar coneix. biològic a l'anàlisi de TCGA.OV. Per 2019.Q2. (EN MARXA)
-* Concretar mètode/s de comparació de resultats.
-* ...
 
 # Conceptes basics:
 - En quins punts utilitzem la info bio? early or late integration?
@@ -106,11 +81,34 @@ see [[Communications]]
 Dades de càncer (TCGA...) preparades ja en format matriu... [http://linkedomics.org/login.php](http://linkedomics.org/login.php)
 En concret, podem fer servir dades de [http://linkedomics.org/data_download/TCGA-OV/](http://linkedomics.org/data_download/TCGA-OV/)
 
-
 Aquest curs veig q al capítol 5 apareix l’AFM i parla de la idea de ponderar grups. Típicament es fa amb els valors propis però podríem veure si es fàcil fer-ho amb la informació biològica
 [http://factominer.free.fr/course/MOOC.html](http://factominer.free.fr/course/MOOC.html)
 
 Enllaç a la vignette de mixomics que explica Multi-block Discriminant Analysis
 [https://mixomicsteam.github.io/Bookdown/diablo.html](https://mixomicsteam.github.io/Bookdown/diablo.html)
 
-# ...
+# Old Working plan
+Al document de Pla de Recerca de Maig de 2017, s'especifiquen les següents tasques principals:
+
+## Main tasks/milestones
+* 2016-2017: Application of integrative multi-omics methods to the study of human brain samples within the VHIR's Ischemic Stroke project
+* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project
+* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results
+* 2018.Q3-2019-Q2: Development of new methods and/or workflows to improve the integration process
+* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application
+
+A data d'avui (finals Desembre 2018) tenim:
+* 2016-2017: Application of integrative multi-omics methods to... Ischemic Stroke project. **FET (falta repetir anàlisi amb darrers criteris i llistes que la Tere em passarà. Previst per 2019.Q1). Donarà lloc a un article (el de tipus biomèdic)**
+* 2017.Q2-2018.Q1: Reproduction of the analysis with data from the TCGA-LUAD project **ONGOING. S'ha fet amb mostres d'OV (falta generar els PDFs d'informe amb el Sweave)**
+* 2017.Q4-2018.Q4: Quantitative and qualitative comparison of results **PENDENT (falta trobar mètode de comparació). Anem tard però no afecta massa la resta**
+* 2018.Q3-2019-Q3: Development of new methods and/or workflows to improve the integration process **ONGOING (incorporar coneix bio via expanded matrix...). Aquest punt i l'anterior donaran lloc a un article (el principal, de tipus bioinfo)**
+* 2019.Q1-2019.Q4: Implementation of R packages and a web-based application **PENDENT. Serà l'article de tipus tècnic.**
+
+## Terminis inmediats
+El calendari actual (a finals d'Abril de 2019) passa per:
+* PREPARAR INFORME DE SEGUIMENT ANUAL --> FET (presentat el dia 1 d'Abril)
+* Repetir anàlisi de mostres humanes d'ictus. (ACABO AQUESTA SETMANA)
+* Acabar anàlisi bàsic de 16, 30 i 100 mostres de TCGA.OV. Per 2019.Q1. Fet, però sense dades GO. (PREPARAR RESULTATS)
+* Incorporar coneix. biològic a l'anàlisi de TCGA.OV. Per 2019.Q2. (EN MARXA)
+* Concretar mètode/s de comparació de resultats.
+* ...
