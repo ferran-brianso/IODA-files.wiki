@@ -8,6 +8,8 @@
 * Meng, C. bioRxiv. 2016
 * Lé Cao, K-A. 2016 https://CRAN.R-project.org/package=mixOmics
 * LinkedOmics: analyzing multi-omics data within and across 32 cancer types. [Vasaikar SV. 2018](https://www.ncbi.nlm.nih.gov/pubmed/29136207)
+* [Mazandu, GK. & Mulder, NJ. PLoS One](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/) Informatio Content-Based Gene Ontology Functional Similarity Measures...
+
 
 # Prioritàries per llegir
 * **Comparison and evaluation of integrative methods for the analysis of multilevel omics data: a study based on simulated and experimental cancer data.** [Pucher MB. Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/29688321)
