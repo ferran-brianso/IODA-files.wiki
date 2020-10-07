@@ -29,6 +29,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
+* ...
+
 ### 2020-09-16: Completat anàlisi mixomics amb dades de 150 pacients TCGA.breast
 * No fem reunió, però vaig preparant resultats per a comparar-los dps amb els data sets anotats.
 
