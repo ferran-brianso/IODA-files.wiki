@@ -30,7 +30,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Preparar data sets on la info biològica sigui molt semblant
 
 ### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
-* ...
+* Info de Fisher: Loadings dels valors propis, Inercia, % Variabilitat explicada
+* Superposició de les xares resultants?
+* Donar pes als valors de les anotacions a les GO, perque no quedin apartades com a un altre grup a les gràfiques tipus PCA...
 
 ### 2020-09-16: Completat anàlisi mixomics amb dades de 150 pacients TCGA.breast
 * No fem reunió, però vaig preparant resultats per a comparar-los dps amb els data sets anotats.
