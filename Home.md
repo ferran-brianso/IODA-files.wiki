@@ -29,6 +29,8 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2020-10-21: Revisió de resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+
 ### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
 * Info de Fisher: Loadings dels valors propis, Inercia, % Variabilitat explicada
 * Superposició de les xares resultants?
