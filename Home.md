@@ -30,6 +30,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Preparar data sets on la info biològica sigui molt semblant
 
 ### 2020-10-21: Revisió de resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+* (Parlem amb Ricardo també sobre un estudi que fa ell a la UEB)
+* Hem de poder veure les categories GO com si fossin nous 'feats' (associats a gens o a prots) en els resultats
+* No cal que les categories afegides a gens i prots siguin les mateixes (sí cali quan les afegíem com a columnes, com si fossin mostres extra).
 
 ### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
 * Info de Fisher: Loadings dels valors propis, Inercia, % Variabilitat explicada
