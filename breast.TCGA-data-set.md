@@ -60,3 +60,10 @@ I alguns dels resultats a revisar són els cercles de correlació i les xarxes d
 ![](https://github.com/ferran-brianso/IODA/blob/master/corrCircle.06.Ann.png)
 ![](https://github.com/ferran-brianso/IODA/blob/master/relNetwork0.6.png)
 ![](https://github.com/ferran-brianso/IODA/blob/master/relNetwork0.6.Ann.png)
+
+així com també les taules amb els valors dels elements de les xarxes, que estan en els següents fitxers:
+
+https://github.com/ferran-brianso/IODA/blob/master/relNetworkValues0.5.csv
+https://github.com/ferran-brianso/IODA/blob/master/relNetworkValues0.5.Ann.csv
+
+Pels que d'entrada cal destacar que passem de tenir 139 relacions > |0.5| sense anotacions o tenir-ne 612 amb les GO afegides.
