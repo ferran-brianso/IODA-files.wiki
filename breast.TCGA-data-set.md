@@ -54,8 +54,9 @@ Les dades d'anotació generades per l'script mencionat just abans, serveixen per
 
 Els scripts per a aquesta funció són https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics.R i https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics_AnnMatr.R
 
-I alguns dels resultats a revisar són
+I alguns dels resultats a revisar són els cercles de correlació i les xarxes de relació (sense anotacions a dalt, amb anotacions a sota):
 
 ![](https://github.com/ferran-brianso/IODA/blob/master/corrCircle.06.png)
 ![](https://github.com/ferran-brianso/IODA/blob/master/corrCircle.06.Ann.png)
-
+![](https://github.com/ferran-brianso/IODA/blob/master/relNetwork0.6.png)
+![](https://github.com/ferran-brianso/IODA/blob/master/relNetwork0.6.Ann.png)
