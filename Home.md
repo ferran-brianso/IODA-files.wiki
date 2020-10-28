@@ -32,6 +32,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 ### 2020-10-28: Ja tenim resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * Podem comparar outputs del mixomics amb i sense categories GO com a features afegides a les files de les dades (g: i p:)
 * Les categories afegides a gens i prots eren les mateixes (derivades d'anotar per topGO a BP sense mirar enriquiment, i considerants sols aquelles GO amb un nombre d'elements, siguin gens o prots, >= a 10), però NO caldria -> ¿Potser tocaria anotar sols aquelles GO i/o Pathways que surtin enriquits per gens i prots, respectivament?
+* veure scripts https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics.R i https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics_AnnMatr.R pels detalls del codi
 
 ### 2020-10-21: Esperant resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * (Parlem amb Ricardo també sobre un estudi que fa ell a la UEB)
