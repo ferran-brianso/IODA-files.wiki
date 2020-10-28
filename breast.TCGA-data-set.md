@@ -49,3 +49,8 @@ A partir d'aquí, veure com fem el procés amb l'script https://github.com/ferra
 Obtenim una primera comparativa de les anotacions obtingudes a partir de les dades de cada data set amb el goProfiles:
 
 ![](https://github.com/ferran-brianso/IODA/blob/master/goProfiles.png)
+
+Les dades d'anotació generades per l'script mencionat just abans, serveixen per alimentar la part d'anàlisi integrativa emprant mixomics, on podem fer el procés amb i sense anotacions afegides com a files extra a les features (siguin gens o prots, de fet a totes dues matrius).
+
+Els scripts per a aquesta funció són https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics.R i https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics_AnnMatr.R
+
