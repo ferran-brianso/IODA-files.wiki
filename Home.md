@@ -29,10 +29,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2020-10-28: Ja tenim resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+* Podem comparar outputs del mixomics amb i sense categories GO com a features afegides a les files de les dades (g: i p:)
+* Les categories afegides a gens i prots eren les mateixes (derivades d'anotar per topGO a BP sense mirar enriquiment, i considerants sols aquelles GO amb un nombre d'elements, siguin gens o prots, >= a 10), però NO caldria -> ¿Potser tocaria anotar sols aquelles GO i/o Pathways que surtin enriquits per gens i prots, respectivament?
+
 ### 2020-10-21: Esperant resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * (Parlem amb Ricardo també sobre un estudi que fa ell a la UEB)
 * Hem de poder veure les categories GO com si fossin nous 'feats' (associats a gens o a prots) en els resultats
-* No cal que les categories afegides a gens i prots siguin les mateixes (sí cali quan les afegíem com a columnes, com si fossin mostres extra).
+* No cal que les categories afegides a gens i prots siguin les mateixes (sí calia quan les afegíem com a columnes, com si fossin mostres extra).
 
 ### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
 * Info de Fisher: Loadings dels valors propis, Inercia, % Variabilitat explicada
