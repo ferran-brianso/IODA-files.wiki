@@ -29,6 +29,12 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2020-11-03: Hem revisat els resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+* Preparar sistema per escollir categories d'anotació a afegir a cada data set (que siguin diferents i específiques, segons enriquiment...)
+* Començar a donar estructura de paquet als scripts
+* Buscar alternativa al RCCA de mixomics pq sigui més àgil i flexible
+* Alex em passarà referència del shiny que ha fet en Pol per a antologia de nutrició
+
 ### 2020-10-28: Ja tenim resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * Podem comparar outputs del mixomics amb i sense categories GO com a features afegides a les files de les dades (g: i p:)
 * Les categories afegides a gens i prots eren les mateixes (derivades d'anotar per topGO a BP sense mirar enriquiment, i considerants sols aquelles GO amb un nombre d'elements, siguin gens o prots, >= a 10), però NO caldria -> ¿Potser tocaria anotar sols aquelles GO i/o Pathways que surtin enriquits per gens i prots, respectivament?
