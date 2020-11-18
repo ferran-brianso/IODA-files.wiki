@@ -29,6 +29,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2020-11-18: Poques novetats. Vaig presentar informe anual a la UB
+* Presentat informe anual a la UB https://github.com/ferran-brianso/IODA/blob/master/AnnualReport%20FerranBrianso%20November2020.pdf amb resposta satisfactòria de la comisió de seguiment.
+
 ### 2020-11-03: Hem revisat els resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * Preparar sistema per escollir categories d'anotació a afegir a cada data set (que siguin diferents i específiques, segons enriquiment...)
 * Començar a donar estructura de paquet als scripts
