@@ -29,11 +29,11 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
-### 2020-12-18: Reunió prèvia a Vacannces Nadal.
+### 2020-12-18: Reunió prèvia a Vacances Nadal.
 * Proposem terminis per a les següents tasques pendents:
-** 23-Des: Preparar un altre data set per incorporar al paquet que crearem (potser amb exemple de info biològica diferent i info bio. molt semblant?)
-** 30-Des: Presentar alternatives al RCCA del mixomics per a la part d'integració
-** 7-Gen: Revisar estructura del paquet d'R que estem creant
+* **23-Des:** Preparar un altre data set per incorporar al paquet que crearem (potser amb exemple de info biològica diferent i info bio. molt semblant?)
+* **30-Des:** Presentar alternatives al RCCA del mixomics per a la part d'integració
+* **7-Gen:** Revisar estructura del paquet d'R que estem creant
 
 ### 2020-12-09: Poques novetats. Revisem estat dels temes pendents.
 
