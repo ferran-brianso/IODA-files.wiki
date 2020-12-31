@@ -1,3 +1,7 @@
+# Books and Chapters
+[https://compgenomr.github.io/book/multiomics.html](https://compgenomr.github.io/book/multiomics.html)
+
+
 # Main bibliographic references (i d'on prové la cita)
 * [Gomez-Cabrero, D. BMC Syst Biol. 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4101704/) (PlaRec2017: need to improve IODA)
 * [Lé Cao, K-A. Bioinformatics. 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781751/) (PlaRec2017: "novel" IODA approaches, integrOmics = mixOmics)
