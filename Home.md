@@ -33,7 +33,8 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Com trobo datasets semblants en anotacions? Els construeixo jo mateix a partir de dades prèvies...
 * ¿Com implemento les diferents opcions de reducció de dimensions (p.ex. les opcions del Mixomics/Diablo més les del RGCCA... en una mateix script/paquet? Potser m'hauria de quedar sols un paquet de R que faci la feina dura i preparar el meu com a wrapper per a aquest? Quin agafo doncs?
 
-### 2021-02-10: Reunió feta (però sense apunts registrats aquí). Terminis de Nadal no assolits, però tot en marxa. (Espero tenir-ho per Q2)
+### 2021-02-10: Reunió feta (però sense apunts registrats aquí). 
+Terminis de Nadal no assolits, però tot en marxa. (Espero tenir-ho per Q2)
 
 ### 2020-12-18: Reunió prèvia a Vacances Nadal.
 * Proposem terminis per a les següents tasques pendents:
