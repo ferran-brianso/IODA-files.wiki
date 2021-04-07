@@ -21,13 +21,19 @@ de forma modular i pràctica.
 _All these objectives are in agreement with the tasks defined within a project partially supported by Grant MTM2015-64465-C2-1-R (MINECO/FEDER) from the Ministerio de Economía y Competitividad (Spain), to which the PhD Thesis proposed here is related._
 
 # Current Tasks
-Tasques actuals en marxa a mitjans de 2020. **Primer llista d'idees pendents, seguida de la relació de dies en que ens hem reunit i el detall de la feina que s'ha anat fent**.
+Tasques actuals en marxa a mitjans de 2021. **Primer llista d'idees pendents, seguida de la relació de dies en que ens hem reunit i el detall de la feina que s'ha anat fent**.
 
 * Mesurar la similaritat semàntica de la info de les anotacions
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
+
+### 2021-04-07: Principals entrebancs en les feines en marxa fins ara:
+* ¿Com trobo datasets semblants en anotacions? Els construeixo jo mateix a partir de dades prèvies...
+* ¿Com implemento les diferents opcions de reducció de dimensions (p.ex. les opcions del Mixomics/Diablo més les del RGCCA... en una mateix script/paquet? Potser m'hauria de quedar sols un paquet de R que faci la feina dura i preparar el meu com a wrapper per a aquest? Quin agafo doncs?
+
+### 2021-02-10: Reunió feta (però sense apunts registrats aquí). Terminis de Nadal no assolits, però tot en marxa. (Espero tenir-ho per Q2)
 
 ### 2020-12-18: Reunió prèvia a Vacances Nadal.
 * Proposem terminis per a les següents tasques pendents:
