@@ -30,7 +30,8 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Preparar data sets on la info biològica sigui molt semblant
 
 ### 2021-04-14: 
-* Proves per intentar trobar dades a [https://www.omicsdi.org/](https://www.omicsdi.org/). De moment, la cerca per browser no funciona bé, ja que no ostra cap resultat si es filtra per 'omics type'. A més, quan finalment s'accedeix a un dels experiments, el problema és que es poden descarregar els fitxers crus originals, però no les taules de features (i menys encara les toptables ranquejades) processades.
+* Proves per intentar trobar dades a [https://www.omicsdi.org/](https://www.omicsdi.org/). 
+* De moment, la cerca per browser no funciona bé, ja que no ostra cap resultat si es filtra per 'omics type'. A més, quan finalment s'accedeix a un dels experiments, el problema és que es poden descarregar els fitxers crus originals, però no les taules de features (i menys encara les toptables ranquejades) processades.
 
 ### 2021-04-07: Principals entrebancs en les feines en marxa fins ara:
 * ¿Com trobo datasets semblants en anotacions? Els construeixo jo mateix a partir de dades prèvies...
