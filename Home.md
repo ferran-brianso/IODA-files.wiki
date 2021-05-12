@@ -29,6 +29,23 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-05-12: 
+* Passo a l'Alex la versió més recent de l'script d'expansió de les matrius d'expressió amb dades d'anotacions de GO.
+
+Script que expandeix les matrius d'expressió afegint:
+1. en columnes, les anotacions binàries a categories GO
+2. en files, la mitjana (o la suma) de les expressions d'aquells valors de gens anotats a les GO
+
+En aquest cas, agafo un dataset de TCGA inclòs a mixomics (150 mostres x 200 gens) i anoto a GO de manera molt simple (escollint les GO categs amb >10 gens de la meva llista inclosos en elles), per acabar donant una matriu amb les expressions dels gens (en 200 files) + 6 files extra amb les mitjanes calculades a partir de les 6 GO anotades.
+
+Detall de nomenclatura i estructura de les matrius que vaig obtenint: 
+* 'genes': Matriu d'exprs inicial, amb 150 mostres x 200 gens
+* 'categ.matrix': Matriu d'anotacions binàries, 200 gens x 6 GO
+* 'anot.matrix': Matriu amb les expressions dels 200 gens x les 150 mostres + 6 anotacions binàries a categs concatenades en columna, 200 x 156
+* 'expand.matrix': Matriu expandida amb tot, 206 (gens + mitjanes de GO) x 156 (mostres + GO binàries)
+* 'ann.expr.matrix': Matriu final amb les exprs dels gens + les mitjanes de les 6 categs concatenades en files x cada una de les mostres (ja sense categs binàries), 206 x 150
+
+
 ### 2021-04-14: 
 * Proves per intentar trobar dades a [https://www.omicsdi.org/](https://www.omicsdi.org/). 
 * De moment, la cerca per browser no funciona bé, ja que no ostra cap resultat si es filtra per 'omics type'. A més, quan finalment s'accedeix a un dels experiments, el problema és que es poden descarregar els fitxers crus originals, però no les taules de features (i menys encara les toptables ranquejades) processades.
