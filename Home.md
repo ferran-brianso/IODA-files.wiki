@@ -30,7 +30,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Preparar data sets on la info biològica sigui molt semblant
 
 ### 2021-05-12: 
-* Passo a l'Alex la versió més recent de l'script d'expansió de les matrius d'expressió amb dades d'anotacions de GO.
+* Passo a l'Alex la versió més recent de l'script d'expansió de les matrius d'expressió amb dades d'anotacions de GO: [https://github.com/ferran-brianso/IODA/blob/master/20210512_expand.breast.TCGA.data.R](20210512_expand.breast.TCGA.data.R)
 
 Script que expandeix les matrius d'expressió afegint:
 1. en columnes, les anotacions binàries a categories GO
