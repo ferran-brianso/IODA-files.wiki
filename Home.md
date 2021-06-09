@@ -29,6 +29,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-06-02: 
+* Hem mirat el paquet Targets, i adaptarem el/s pipeline/s del projecte de tesi al format que ells proposen. Un script base de crida als objectes i a les funcions, que genera un report html fet amb Rmd de forma molt directa.
+* Proves fetes amb l'exemple del propi paquet, que farem servir, ampliat, per a un taller al Retrat del GRBIO2021 de juliol.
+
 ### 2021-05-12: 
 * Passo a l'Alex la versió més recent de l'script d'expansió de les matrius d'expressió amb dades d'anotacions de GO: [20210512_expand.breast.TCGA.data.R](https://github.com/ferran-brianso/IODA/blob/master/20210512_expand.breast.TCGA.data.R)
 
