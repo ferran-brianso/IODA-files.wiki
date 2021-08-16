@@ -33,7 +33,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Propera reunió...
 
 ### 2021-08-12: 
-* Hem adaptat les funcions d'anotar i expandir una taula de dades òmiques al format Targets.
+* Hem adaptat les funcions d'anotar i expandir una taula de dades òmiques al format Targets: [annotate.and.expand.data_targets.zip](https://github.com/ferran-brianso/IODA/blob/master/annotate.and.expand.data_targets.zip)
 * Ara procedirem a adaptar també els scripts de integració del pipeline previ.
 
 ### 2021-06-02: 
