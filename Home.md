@@ -29,6 +29,13 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-08-17: 
+* Propera reunió...
+
+### 2021-08-12: 
+* Hem adaptat les funcions d'anotar i expandir una taula de dades òmiques al format Targets.
+* Ara procedirem a adaptar també els scripts de integració del pipeline previ.
+
 ### 2021-06-02: 
 * Hem mirat el paquet Targets, i adaptarem el/s pipeline/s del projecte de tesi al format que ells proposen. Un script base de crida als objectes i a les funcions, que genera un report html fet amb Rmd de forma molt directa.
 * Proves fetes amb l'exemple del propi paquet, que farem servir, ampliat, per a un taller al Retrat del GRBIO2021 de juliol.
