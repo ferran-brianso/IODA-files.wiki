@@ -29,8 +29,13 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-08-21: 
+* 
+
 ### 2021-08-17: 
-* Propera reunió...
+* Revisem versió Targets del Annotate_and_expand... i mirem resultats previs del pipeline de Mixomics
+* Cal poder fer un sistema d'anotacions més complex, amb més criteri, però per ara farem la funció per llegir anotacions predefinides en un fitxer de text.
+* Alex mira com es feia per poder acotar que les categories GO recuperades no siguin redundants (evitar que s'anotin les categories superiors si ja en tenim una de filla ben anotada).
 
 ### 2021-08-12: 
 * Hem adaptat les funcions d'anotar i expandir una taula de dades òmiques al format Targets: [annotate.and.expand.data_targets.zip](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets.zip)
