@@ -28,6 +28,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Factoritzar les matrius un cop hi hem integrat les anotacions?
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
+* **Habilitar sistema per llegir les anotacions d'un fitxer de text**
 
 ### 2021-08-21: 
 * 
