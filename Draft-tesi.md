@@ -26,18 +26,18 @@ Pel que fa a la tesi clàssica:
 La redacció de les tesis haurà de ser en una de les dues llengües oficials a la UB (català o castellà) o bé en anglès, entenent aquesta com a llengua del programa i d’ús científic en l’àrea del Programa de Doctorat de Biomedicina. 
 
 
-#Table of Contents
+# Table of Contents
 
-#Introduction
+# Introduction
 
-#Objectives
+# Objectives
 
-#Methodology
+# Methodology
 
-#Results
+# Results
 
-#Discussion
+# Discussion
 
-#Conclusions
+# Conclusions
 
-#Bibliografy
+# Bibliografy
