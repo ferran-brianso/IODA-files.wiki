@@ -1,6 +1,6 @@
 Pàgina per anar redactant el draft de la tesi doctoral
 
-Segons el reueriments de la UB
+Segons el requeriments de la UB
 [http://www.ub.edu/doctorat_biomedicina/docs/Estructura_programa/normativa_tesi_catala.pdf](http://www.ub.edu/doctorat_biomedicina/docs/Estructura_programa/normativa_tesi_catala.pdf)
 
 Pel que fa a la tesi clàssica:
