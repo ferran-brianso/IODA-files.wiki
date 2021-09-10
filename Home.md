@@ -29,6 +29,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-09-10:
+* Veure com crear Summarized Experiment --> Multiview... per treballar amb diversos experiments (derivats de l'ExpressionSet)
+* Si podem fer això, preparar scripts per treballar amb N data sets.
+
 ### 2021-08-21: 
 * Ja he habilitat, a la versió 2 de [AnnotateAndExpandData_targets](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets_v2.zip), un sistema per llegir les anotacions d'un fitxer de text enlloc de fer-les a partir de la GO.
 
