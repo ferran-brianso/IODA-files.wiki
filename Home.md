@@ -29,6 +29,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-09-16:
+* Ja hem adaptat l'script d'anotar i expandir per a dos data inputs
+* Afegirem sistema estandard per afegir anotacions via Enrichment Analysis clàssic amb **Cluster Profiler** (que permet comparativa de resultats d'anotació). Veure si després es pot fer amb altres DB (pathways..?)
+
 ### 2021-09-10:
 * Veure com crear SummarizedExperiment --> MultiAssayExperiment... per treballar amb diversos experiments (derivats de l'ExpressionSet)
 * Si podem fer això, preparar scripts per treballar amb N data sets.
