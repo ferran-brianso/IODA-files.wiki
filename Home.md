@@ -33,6 +33,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Veure com crear SummarizedExperiment --> MultiAssayExperiment... per treballar amb diversos experiments (derivats de l'ExpressionSet)
 * Si podem fer això, preparar scripts per treballar amb N data sets.
 
+### 2021-09-28 i 2021-09-02:
+* **Decidim muntar tot el sistema de scripts de les diferents parts de l'anàlisi com un projecte RStudio amb CVS de Github. Passo tots els scripts actuals a (https://github.com/ferran-brianso/IODA-scripts) i deixem aquest Repo (IODA-files) com a allotjament per a wiki i la resta de continguts, però ja no els scripts del futur paquet...**
+
 ### 2021-08-21: 
 * Ja he habilitat, a la versió 2 de [AnnotateAndExpandData_targets](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets_v2.zip), un sistema per llegir les anotacions d'un fitxer de text enlloc de fer-les a partir de la GO.
 
