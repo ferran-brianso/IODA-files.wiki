@@ -29,6 +29,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2021-10-06:
+* Quasi a punt resum anual. Falten afegir refes actuals, que revisem amb Alex: Subramanian 2020, Krassowski 2020 i Cantini 2021
+* Alex ja té exemple MFA. Quan pugui, executar amb indicació dels cancer subtypes de les mostres del TCGA.
+
+### 2021-09-29:
+* Haig de presentar resum anual de tesi a secretaria de doctorat!
+* Comentem amb l'Alex quins canvis hem de fer a la versió de 2020 i m'hi poso.
+
 ### 2021-09-16:
 * Ja hem adaptat l'script d'anotar i expandir per a dos data inputs
 * Afegirem sistema estandard per afegir anotacions via Enrichment Analysis clàssic amb **Cluster Profiler** (que permet comparativa de resultats d'anotació). Veure si després es pot fer amb altres DB (pathways..?)
