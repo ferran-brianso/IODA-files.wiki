@@ -51,6 +51,8 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 (ii) a Gene Enrichment Analysis (based on Hypergeometric tests against all GO categories, with FDR correction[ref clusterProfiler]) is performed in order to retrieve the most relevant annotations to that set of genes/features. 
 [mostrar exemple]
 
+[afegir aquí la opció d'afegir les anotacions com a individus suplementaris enlloc de variables]
+
 ![Addition of GO terms overview](https://github.com/ferran-brianso/IODA-files/blob/master/addition_of_GO_terms.png)
 
 Alternatively, manual annotations can be provided (eg. GO terms, canonical pathways, or even annotation to custom entities) as an optional input file. [mostrar el format requerit].
