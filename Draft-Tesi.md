@@ -35,15 +35,26 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 # Methodology
 
 [Idees clau]
-The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration outcomes as well as their biological interpretability.
+
+**The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration outcomes as well as their biological interpretability.**
+
+[Passos principals]
 
 0. Start the process already having a couple of data sets from distinct 'omics sources, mapped to gene ids (if GO annotation has to be performed), containing the results from a selection of differentially expressed genes or most relevant proteins analysis, or similar.
 [explicar aquí els requeriments de format dels data sets d'entrada!!]
 
-1. For each input data set, if annotations are not already provided, a Gene Enrichment Analysis (based on Hypergeometric tests against all GO categories, with FDR correction) is performed in order to retrieve the most relevant annotations to that set of genes/features.
+1. For each input data set, if annotations are not already provided, two distinct basic annotation methods can be performed:
+
+(i) a basic GO mapping, returning annotations to those GO entities for which we find more than a certain number of features (gene ids coming from our data set) annotated to them,
+[mostrar formula]
+
+(ii) a Gene Enrichment Analysis (based on Hypergeometric tests against all GO categories, with FDR correction[ref clusterProfiler]) is performed in order to retrieve the most relevant annotations to that set of genes/features. 
+
+Alternatively, manual annotations can be provided (eg. GO terms, canonical pathways, or even annotation to custom entities) as an optional input file. [mostrar el format requerit].
+
+Other annotation methods can be implemented, as functions to be used by the main pipeline, if more complex methods for biological information addition are required.
 
 ![Addition of GO terms overview](https://github.com/ferran-brianso/IODA-files/blob/master/addition_of_GO_terms.png)
-
 
 
 # Results
