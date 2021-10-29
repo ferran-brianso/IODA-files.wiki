@@ -36,7 +36,7 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 
 [Idees clau]
 
-**The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration outcomes as well as their biological interpretability.**
+**The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration/analysis outcomes as well as their biological interpretability.**
 
 [Passos principals]
 
