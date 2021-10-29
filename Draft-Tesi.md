@@ -34,11 +34,24 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 
 # Methodology
 
+[Idees clau]
+The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration outcomes as well as their biological interpretability.
+
+0. Start the process already having a couple of data sets from distinct 'omics sources, mapped to gene ids (if GO annotation has to be performed), containing the results from a selection of differentially expressed genes or most relevant proteins analysis, or similar.
+[explicar aquí els requeriments de format dels data sets d'entrada!!]
+
+1. For each input data set, if annotations are not already provided, a Gene Enrichment Analysis (based on Hypergeometric tests against all GO categories, with FDR correction) is performed in order to retrieve the most relevant annotations to that set of genes/features.
+
+
 
 
 # Results
 
 # Discussion
+
+[punts de millora]
+- Poder fer servir 3 o més conjunts de dades
+
 
 # Conclusions
 
