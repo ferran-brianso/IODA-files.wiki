@@ -42,6 +42,7 @@ The addition of biological annotations to the data sets being integrated, prior 
 
 1. For each input data set, if annotations are not already provided, a Gene Enrichment Analysis (based on Hypergeometric tests against all GO categories, with FDR correction) is performed in order to retrieve the most relevant annotations to that set of genes/features.
 
+![Addition of GO terms overview](https://github.com/ferran-brianso/IODA-files/blob/master/addition_of_GO_terms.png)
 
 
 
