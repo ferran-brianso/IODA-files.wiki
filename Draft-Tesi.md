@@ -61,7 +61,7 @@ Other annotation methods can be implemented, as functions to be used by the main
 
 Once the annotations are already computed, mapping each feature of the input data set to the corresponding biological entity, they can be used to generate new features (as new rows), computing the average value [punt de millora: ¿funció de ponderació?] of the expression/intensity values from all original features being mapped to the annotated biological entities.
 
-
+![Expansion by addition of new feats](https://github.com/ferran-brianso/IODA-files/blob/master/addition_of_new_feats.png)
 
 # Results
 
