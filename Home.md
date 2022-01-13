@@ -32,7 +32,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 ### 2022-01-13:
 * Reprenem reunions amb Alex. 
 * No he pogut configurar el tema del SummarizedExperiment (¿insistim o ho deixem?)
-* Estic preparant anotació biològica via ClusterProfiler
+* Estic preparant anotació biològica via [ClusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/index.html)
 
 ### 2021-10-06:
 * Quasi a punt resum anual. Falten afegir refes actuals, que revisem amb Alex: Subramanian 2020, Krassowski 2020 i Cantini 2021
