@@ -29,6 +29,11 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-01-13:
+* Reprenem reunions amb Alex. 
+* No he pogut configurar el tema del SummarizedExperiment (¿insistim o ho deixem?)
+* Estic preparant anotació biològica via ClusterProfiler
+
 ### 2021-10-06:
 * Quasi a punt resum anual. Falten afegir refes actuals, que revisem amb Alex: Subramanian 2020, Krassowski 2020 i Cantini 2021
 * Alex ja té exemple MFA. Quan pugui, executar amb indicació dels cancer subtypes de les mostres del TCGA.
@@ -80,7 +85,6 @@ Detall de nomenclatura i estructura de les matrius que vaig obtenint:
 * 'anot.matrix': Matriu amb les expressions dels 200 gens x les 150 mostres + 6 anotacions binàries a categs concatenades en columna, 200 x 156
 * 'expand.matrix': Matriu expandida amb tot, 206 (gens + mitjanes de GO) x 156 (mostres + GO binàries)
 * 'ann.expr.matrix': Matriu final amb les exprs dels gens + les mitjanes de les 6 categs concatenades en files x cada una de les mostres (ja sense categs binàries), 206 x 150
-
 
 ### 2021-04-14: 
 * Proves per intentar trobar dades a [https://www.omicsdi.org/](https://www.omicsdi.org/). 
