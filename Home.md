@@ -31,7 +31,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 
 ### 2022-01-13:
 * Reprenem reunions amb Alex. 
-* No he pogut configurar el tema del [SummarizedExperiment](https://www.bioconductor.org/help/course-materials/2019/BSS2019/04_Practical_CoreApproachesInBioconductor.html) (¿insistim o ho deixem?)
+* No he pogut configurar el tema del [SummarizedExperiment](https://www.bioconductor.org/help/course-materials/2019/BSS2019/04_Practical_CoreApproachesInBioconductor.html) (¿insistim o ho deixem? --> mirem si amb el link anterior ho aclaro)
 * Estic preparant anotació biològica via [ClusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/index.html). El mateix equip proposa [GOSemSim](https://yulab-smu.top/biomedical-knowledge-mining-book/) com a paquet d'anàlisi de similaritat semàntica.
 
 ### 2021-10-06:
