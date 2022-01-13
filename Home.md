@@ -29,43 +29,43 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
-### 2021-10-06:
+#### 2021-10-06:
 * Quasi a punt resum anual. Falten afegir refes actuals, que revisem amb Alex: Subramanian 2020, Krassowski 2020 i Cantini 2021
 * Alex ja té exemple MFA. Quan pugui, executar amb indicació dels cancer subtypes de les mostres del TCGA.
 
-### 2021-09-29:
+#### 2021-09-29:
 * Haig de presentar resum anual de tesi a secretaria de doctorat!
 * Comentem amb l'Alex quins canvis hem de fer a la versió de 2020 i m'hi poso.
 
-### 2021-09-16:
+#### 2021-09-16:
 * Ja hem adaptat l'script d'anotar i expandir per a dos data inputs
 * Afegirem sistema estandard per afegir anotacions via Enrichment Analysis clàssic amb **Cluster Profiler** (que permet comparativa de resultats d'anotació). Veure si després es pot fer amb altres DB (pathways..?)
 
-### 2021-09-10:
+#### 2021-09-10:
 * Veure com crear SummarizedExperiment --> MultiAssayExperiment... per treballar amb diversos experiments (derivats de l'ExpressionSet)
 * Si podem fer això, preparar scripts per treballar amb N data sets.
 
-### 2021-08-28 i 2021-09-02:
+#### 2021-08-28 i 2021-09-02:
 * **Decidim muntar tot el sistema de scripts de les diferents parts de l'anàlisi com un projecte RStudio amb CVS de Github. Passo tots els scripts actuals a (https://github.com/ferran-brianso/IODA-scripts) i deixem aquest Repo (IODA-files) com a allotjament per a wiki i la resta de continguts, però ja no els scripts del futur paquet...**
 
-### 2021-08-21: 
+#### 2021-08-21: 
 * Ja he habilitat, a la versió 2 de [AnnotateAndExpandData_targets](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets_v2.zip), un sistema per llegir les anotacions d'un fitxer de text enlloc de fer-les a partir de la GO.
 
-### 2021-08-17: 
+#### 2021-08-17: 
 * Revisem versió Targets del Annotate_and_expand... i mirem resultats previs del pipeline de Mixomics
 * Cal poder fer un sistema d'anotacions més complex, amb més criteri, però per ara farem la funció per llegir anotacions predefinides en un fitxer de text.
 * Alex mira com es feia per poder acotar que les categories GO recuperades no siguin redundants (evitar que s'anotin les categories superiors si ja en tenim una de filla ben anotada).
 
-### 2021-08-12: 
+#### 2021-08-12: 
 * Hem adaptat les funcions d'anotar i expandir una taula de dades òmiques al format Targets: [AnnotateAndExpandData_targets.zip](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets.zip)
 ![](https://github.com/ferran-brianso/IODA/blob/master/AnnotateAndExpandData_targets.png)
 * Ara procedirem a adaptar també els scripts de integració del pipeline previ.
 
-### 2021-06-02: 
+#### 2021-06-02: 
 * Hem mirat el paquet Targets, i adaptarem el/s pipeline/s del projecte de tesi al format que ells proposen. Un script base de crida als objectes i a les funcions, que genera un report html fet amb Rmd de forma molt directa.
 * Proves fetes amb l'exemple del propi paquet, que farem servir, ampliat, per a un taller al Retrat del GRBIO2021 de juliol.
 
-### 2021-05-12: 
+#### 2021-05-12: 
 * Passo a l'Alex la versió més recent de l'script d'expansió de les matrius d'expressió amb dades d'anotacions de GO: [20210512_expand.breast.TCGA.data.R](https://github.com/ferran-brianso/IODA/blob/master/20210512_expand.breast.TCGA.data.R)
 
 Script que expandeix les matrius d'expressió afegint:
@@ -82,69 +82,69 @@ Detall de nomenclatura i estructura de les matrius que vaig obtenint:
 * 'ann.expr.matrix': Matriu final amb les exprs dels gens + les mitjanes de les 6 categs concatenades en files x cada una de les mostres (ja sense categs binàries), 206 x 150
 
 
-### 2021-04-14: 
+#### 2021-04-14: 
 * Proves per intentar trobar dades a [https://www.omicsdi.org/](https://www.omicsdi.org/). 
 * De moment, la cerca per browser no funciona bé, ja que no ostra cap resultat si es filtra per 'omics type'. A més, quan finalment s'accedeix a un dels experiments, el problema és que es poden descarregar els fitxers crus originals, però no les taules de features (i menys encara les toptables ranquejades) processades.
 * Revisats també els continguts del capítol 11 de [Computational Genomics with R](https://compgenomr.github.io/book/biological-interpretation-of-latent-factors.html), que parla de l'anàlisi multi-òmica i la interpretació biològica dels factors latents generats en aquest procés. 
 
-### 2021-04-07: Principals entrebancs en les feines en marxa fins ara:
+#### 2021-04-07: Principals entrebancs en les feines en marxa fins ara:
 * ¿Com trobo datasets semblants en anotacions? Els construeixo jo mateix a partir de dades prèvies...
 * ¿Com implemento les diferents opcions de reducció de dimensions (p.ex. les opcions del Mixomics/Diablo més les del RGCCA... en una mateix script/paquet? Potser m'hauria de quedar sols un paquet de R que faci la feina dura i preparar el meu com a wrapper per a aquest? Quin agafo doncs?
 
-### 2021-02-10: Reunió feta (però sense apunts registrats aquí). 
+#### 2021-02-10: Reunió feta (però sense apunts registrats aquí). 
 Terminis de Nadal no assolits, però tot en marxa. (Espero tenir-ho per Q2)
 
-### 2020-12-18: Reunió prèvia a Vacances Nadal.
+#### 2020-12-18: Reunió prèvia a Vacances Nadal.
 * Proposem terminis per a les següents tasques pendents:
 * **23-Des:** Preparar un altre data set per incorporar al paquet que crearem (potser amb exemple de info biològica diferent i info bio. molt semblant?)
 * **30-Des:** Presentar alternatives al RCCA del mixomics per a la part d'integració
 * **7-Gen:** Revisar estructura del pipeline d'anàlisis
 
-### 2020-12-09: Poques novetats. Revisem estat dels temes pendents.
+#### 2020-12-09: Poques novetats. Revisem estat dels temes pendents.
 
-### 2020-11-18: Poques novetats. Vaig presentar informe anual a la UB
+#### 2020-11-18: Poques novetats. Vaig presentar informe anual a la UB
 * Presentat informe anual a la UB https://github.com/ferran-brianso/IODA/blob/master/AnnualReport%20FerranBrianso%20November2020.pdf amb resposta satisfactòria de la comisió de seguiment.
 
-### 2020-11-03: Hem revisat els resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+#### 2020-11-03: Hem revisat els resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * Preparar sistema per escollir categories d'anotació a afegir a cada data set (que siguin diferents i específiques, segons enriquiment...)
 * Començar a donar estructura de paquet als scripts
 * Buscar alternativa al RCCA de mixomics pq sigui més àgil i flexible
 * Alex em passarà referència del shiny que ha fet en Pol per a antologia de nutrició
 
-### 2020-10-28: Ja tenim resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+#### 2020-10-28: Ja tenim resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * Podem comparar outputs del mixomics amb i sense categories GO com a features afegides a les files de les dades (g: i p:)
 * Les categories afegides a gens i prots eren les mateixes (derivades d'anotar per topGO a BP sense mirar enriquiment, i considerants sols aquelles GO amb un nombre d'elements, siguin gens o prots, >= a 10), però NO caldria -> ¿Potser tocaria anotar sols aquelles GO i/o Pathways que surtin enriquits per gens i prots, respectivament?
 * veure scripts https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics.R i https://github.com/ferran-brianso/IODA/blob/master/IntegrativeAnalysis_part2_miXomics_AnnMatr.R pels detalls del codi
 
-### 2020-10-21: Esperant resultats un cop hem integrat info d'anotacions com a files annexes als data sets
+#### 2020-10-21: Esperant resultats un cop hem integrat info d'anotacions com a files annexes als data sets
 * (Parlem amb Ricardo també sobre un estudi que fa ell a la UEB)
 * Hem de poder veure les categories GO com si fossin nous 'feats' (associats a gens o a prots) en els resultats
 * No cal que les categories afegides a gens i prots siguin les mateixes (sí calia quan les afegíem com a columnes, com si fossin mostres extra).
 
-### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
+#### 2020-10-07: Pendent comparació numèrica de resultats expandits amb anotacions i sense
 * Info de Fisher: Loadings dels valors propis, Inercia, % Variabilitat explicada
 * Superposició de les xares resultants?
 * Donar pes als valors de les anotacions a les GO, perque no quedin apartades com a un altre grup a les gràfiques tipus PCA... Mirem abans com queda si afegim la info d'anotacions com a files extra (a la dimensió dels feats, gens o prots, com a suma de les expressions).
 
-### 2020-09-16: Completat anàlisi mixomics amb dades de 150 pacients TCGA.breast
+#### 2020-09-16: Completat anàlisi mixomics amb dades de 150 pacients TCGA.breast
 * No fem reunió, però vaig preparant resultats per a comparar-los dps amb els data sets anotats.
 
-### 2020-09-10: En marxa pipeline (mixomics+mogsa) amb les dades de breast.TCGA. 
+#### 2020-09-10: En marxa pipeline (mixomics+mogsa) amb les dades de breast.TCGA. 
 * Donem cop d'ull als resultats del GoProfiles: Revisar opció que fa test comparatiu per categoria.
 * Farem l'anàlisi integratiu primer tal qual i després afegint les anotacions com a columnes annexes (expandides) a les mostres.
 
-### 2020-09-02: Completada la part de mirar les anotacions des del punt de vista de goProfiles
+#### 2020-09-02: Completada la part de mirar les anotacions des del punt de vista de goProfiles
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
 * veure script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
 
-### 2020-08-26: Continuar amb l'expansió de les dades del TCGA. Ens plantegem de mirar similaritat semàntica i factoritzar
+#### 2020-08-26: Continuar amb l'expansió de les dades del TCGA. Ens plantegem de mirar similaritat semàntica i factoritzar
 
-### 2020-07-15: Expansió de dades de breast.TCGA 
+#### 2020-07-15: Expansió de dades de breast.TCGA 
 Preparació i expansió de les dades de breast cancer de TCGA amb info d'anotacions biològiques.
 * https://github.com/ferran-brianso/IODA/wiki/breast.TCGA-data-set
 * veure script https://github.com/ferran-brianso/IODA/blob/master/20200825_breast.TCGA_topGO_goProfiles.R
 
-### 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA
+#### 2020-07-07: Reproducció pipeline mixomics amb dades de LUSC TCGA
 FET. Veure scripts 
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_getDataWithTCGA2STAT_getLUSCdata.R
 * https://github.com/ferran-brianso/IODA/blob/master/20200707_IODA_part2_miXomics_withLUSCdata.R
