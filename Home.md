@@ -29,6 +29,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-01-19: Revisem draft abtract CEB
+* Editem nova versió de l'abstract per la [CEB Madrid 2022](http://halweb.uc3m.es/cebmadrid/index.html).
+* Alex em passa dades exposoma per veure exemples d'objectes multiassay/experiment.
+
 ### 2022-01-13:
 * Reprenem reunions amb Alex. 
 * No he pogut configurar el tema del [SummarizedExperiment](https://www.bioconductor.org/help/course-materials/2019/BSS2019/04_Practical_CoreApproachesInBioconductor.html) (¿insistim o ho deixem? --> mirem si amb el link anterior ho aclaro)
