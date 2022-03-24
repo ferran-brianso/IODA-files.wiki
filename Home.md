@@ -29,6 +29,12 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-03-24: Comentem detall de com afegim les anotacions
+* MFA opció 1: Xt Yp A (activa, A igual que Xt i Yp)
+* MFA opció 2: Xt Yp A (suplementaria, A secundaria, per il·lustrar)
+* Afegir matriu d'anotacions conjuntes At intersecció Ap
+* Ponderar aquesta matriu conjunta per pes dels VEPs de les matrius del MFA de X i de Y
+
 ### 2022-01-19: Revisem draft abtract CEB
 * Editem nova versió de l'abstract per la [CEB Madrid 2022](http://halweb.uc3m.es/cebmadrid/index.html).
 * Alex em passa dades exposoma per veure exemples d'objectes multiassay/experiment.
