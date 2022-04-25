@@ -29,6 +29,12 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-04-25: Ja tenim la nova versió de annotate_and_expand per al MFA
+* Li passo a l'Alex les matrius a punt
+* Actualitzo scripts a github
+* Veure com ho combinem per al MFA (3 datasets ppals + 2 complem)
+* Preparar un altre dataset d'exemple
+
 ### 2022-03-24: Comentem detall de com afegim les anotacions
 * MFA opció 1: Xt Yp A (activa, A igual que Xt i Yp)
 * MFA opció 2: Xt Yp A (suplementaria, A secundaria, per il·lustrar)
