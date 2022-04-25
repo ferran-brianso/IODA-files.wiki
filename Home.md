@@ -30,10 +30,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * Preparar data sets on la info biològica sigui molt semblant
 
 ### 2022-04-25: Ja tenim la nova versió de annotate_and_expand per al MFA
-* Li passo a l'Alex les matrius a punt
 * Actualitzo scripts a github
 * Veure com ho combinem per al MFA (3 datasets ppals + 2 complem)
 * Preparar un altre dataset d'exemple
+* Passar a l'Alex les matrius a punt (amb dades centrades a 0)
 <img width="489" alt="Snag_26bd212" src="https://user-images.githubusercontent.com/11822013/165145306-64383b1f-0239-45f1-a3e4-492d3c6ec1a4.png">
 
 ### 2022-03-24: Comentem detall de com afegim les anotacions
