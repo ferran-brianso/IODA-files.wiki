@@ -29,6 +29,11 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-05-02: 
+* Córrer MFA amb les dades de 2 datasets, i de 5 datasets
+* Revisar el centrat a 0!!
+* I revisar com entrem els pesos
+
 ### 2022-04-25: Ja tenim la nova versió de annotate_and_expand per al MFA
 * Actualitzo scripts a github
 * Veure com ho combinem per al MFA (3 datasets ppals + 2 complem)
