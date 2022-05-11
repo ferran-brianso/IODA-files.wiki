@@ -29,6 +29,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-05-11: 
+* PREPARAR ELS MATERIALS DE LA XERRADA DEL CEB (que assajarem dimarts 17 o dijous 19)
+* Acabar run del MFA.v2 a partir del codi de l'Alex, indicant condicions experimentals
+* Executar codi MFA.v2 amb les dades de ictus del VHIR
+* Mirar de fer l'anotació amb goProfiler (per a GO, GeneSets i/o Pathways)
+* Llegir paper Benchmark "2021_BenchmarkingMultiOmics.pdf"
+* Donar cop d'ull al llibre [https://compgenomr.github.io/book/]
+
 ### 2022-05-02: 
 * Córrer MFA amb les dades de 2 datasets, i de 5 datasets
 * Revisar el centrat a 0!!
