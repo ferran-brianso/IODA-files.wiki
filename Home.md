@@ -31,7 +31,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 
 ### 2022-09-07:
 * Reprenem activitat després de vacances
-* 
+* Feina pel dia 14: Preparar taula de WP amb les seves tasques concretes (per fer seguiment tipus Gantt)
 
 ### 2022-05-11: 
 * PREPARAR ELS MATERIALS DE LA XERRADA DEL CEB (que assajarem dimarts 17 o dijous 19)
