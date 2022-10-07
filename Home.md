@@ -29,6 +29,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-10-07:
+* Comentem estat de les tasques
+* Quedem en fer la presentació @UB el dia 20
+* Possible font de dades COVID (multi-omics) https://www.pnas.org/doi/full/10.1073/pnas.2018030117
+* Possible font de dades COVID (multi-tissue) https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183071
+* Next meet: dia 13 PASSAR-LI ABANS CODI TARGETS AMB MFA COMPLET!!
+
+
 ### 2022-09-28:
 * Comentem sobre la petició d'ajuda econòmica
 * Preparo doc i el passo a Alex i a la UB
