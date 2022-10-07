@@ -29,6 +29,14 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2022-09-28:
+* Comentem sobre la petició d'ajuda econòmica
+* Preparo doc i el passo a Alex i a la UB
+
+### 2022-09-15:
+* Taula feta. Anotem terminis aprox i detall d'algunes de les activitats
+* Preparar presentació a UB (a partir de la del CEB)
+
 ### 2022-09-07:
 * Reprenem activitat després de vacances
 * Feina pel dia 14: Preparar taula de WP amb les seves tasques concretes (per fer seguiment tipus Gantt)
