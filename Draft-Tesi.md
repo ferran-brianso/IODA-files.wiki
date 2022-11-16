@@ -32,10 +32,14 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 ## Omics data analyses
 Dimensionallity Reduction Techniques
 ## Integrative analyses
-Allows the combination of distinct omics data
+Allows the combination of distinct omics data.
+
 The blind men and the elephant https://en.wikipedia.org/wiki/Blind_men_and_an_elephant
-Interpretability is a weak point of most multi omics approaches
-Methods focus much more on feature selection discovery and interaction highlighting measurement than on clinical or biological interpretability
+
+Interpretability is a weak point of most multi omics approaches.
+
+Methods focus much more on feature selection discovery and interaction highlighting measurement than on clinical or biological interpretability.
+
 ### Review of existing approaches for multi-omics data integration
 
 # Objectives
