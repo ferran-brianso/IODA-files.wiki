@@ -29,6 +29,14 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 # Table of Contents
 
 # Introduction
+## Omics data analyses
+Dimensionallity Reduction Techniques
+## Integrative analyses
+Allows the combination of distinct omics data
+The blind men and the elephant https://en.wikipedia.org/wiki/Blind_men_and_an_elephant
+Interpretability is a weak point of most multi omics approaches
+Methods focus much more on feature selection discovery and interaction highlighting measurement than on clinical or biological interpretability
+### Review of existing approaches for multi-omics data integration
 
 # Objectives
 
@@ -39,6 +47,10 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 **The addition of biological annotations to the data sets being integrated, prior to the integrative analysis itself, can be useful to improve the integration/analysis outcomes as well as their biological interpretability.**
 
 [Passos principals]
+A. Pre process omics datasets in order to include biological information before the joint analysis --> Expanded datasets
+B. Analysis of the expanded datasets by the use of contrasted joint Dimensionallity Reduction techniques
+C. Process semi automation in ease to use tools
+
 
 0. Start the process already having a couple [punt de millora: admetre 3 o + inputs] of data sets from distinct 'omics sources, mapped to gene ids (if GO annotation has to be performed), containing the results from a selection of differentially expressed genes or most relevant proteins analysis, or similar.
 [explicar aquí els requeriments de format dels data sets d'entrada!!]
