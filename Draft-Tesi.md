@@ -31,6 +31,8 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 # Introduction
 ## Omics data analyses
 Dimensionallity Reduction Techniques
+The p>>n situation
+
 ## Integrative analyses
 Allows the combination of distinct omics data.
 
