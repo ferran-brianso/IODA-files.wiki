@@ -42,6 +42,9 @@ Methods focus much more on feature selection discovery and interaction highlight
 
 ### Review of existing approaches for multi-omics data integration
 
+MCIA, RGCCA, MFA...
+Cavill, 2016; Culhane 2003...
+
 # Objectives
 
 # Methodology
