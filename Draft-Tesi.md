@@ -88,6 +88,17 @@ Once the annotations are already computed, mapping each feature of the input dat
 
 ![Snag_216896e](https://user-images.githubusercontent.com/11822013/209190512-09640965-6eed-4068-a90a-9b458ff4616d.png)
 
+![Snag_217d026](https://user-images.githubusercontent.com/11822013/209190728-555bf71e-9572-409d-a62c-2dd3238aff7a.png)
+
+(Traduir) Una vez tenemos las matrices anotadas (parte azul) pasamos a generar las matrices Expandidas (en verde) numerizando estas anotaciones, o sea, calculando la media de las expresiones numéricas de cada individuo para las variables anotadas a cada categoría. Esto se realiza con el producto matricial de los valores numéricos iniciales (expresion, proteinas...) con las matrices traspuestas de sus anotaciones, y luego con la matriz inversa de una matriz diagonal del conteo de cuantas anotaciones ha tenido cada categoría o entidad anotada.
+
+![Snag_2180725](https://user-images.githubusercontent.com/11822013/209190763-b8e7e0ee-9fa4-4191-975b-e40046d42a2b.png)
+
+(Traduir) De esta manera podemos además separar estas matrices expandidas en aquellas que provienen de anotaciones exclusivas de uno u otro data set (Nx, Ny) más la que proviene de las anotaciones compartidas entre ambos (Nxy). En estas matrices, además, podemos incorporar pesos para ponderar la importancia de cada componente (X o Y) si lo vemos oportuno.
+
+![Snag_21bf407](https://user-images.githubusercontent.com/11822013/209191468-3070a406-fcbe-447a-9e71-965fb673b566.png)
+
+
 
 # Results
 
