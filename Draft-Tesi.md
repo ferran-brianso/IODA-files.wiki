@@ -86,6 +86,9 @@ Once the annotations are already computed, mapping each feature of the input dat
 
 ![Expansion by addition of new feats](https://github.com/ferran-brianso/IODA-files/blob/master/addition_of_new_feats.png)
 
+![Snag_216896e](https://user-images.githubusercontent.com/11822013/209190512-09640965-6eed-4068-a90a-9b458ff4616d.png)
+
+
 # Results
 
 # Discussion
