@@ -98,13 +98,20 @@ Once the annotations are already computed, mapping each feature of the input dat
 
 ![Snag_21bf407](https://user-images.githubusercontent.com/11822013/209191468-3070a406-fcbe-447a-9e71-965fb673b566.png)
 
-Detail of the integrative data analyses applied...
+### Detail of the integrative data analyses applied...
+Mètodes:
+ 1. Significació biològica, com faig les anotacions
+ 2. Expansió de les matrius (creació de noves vars a partir de les anotacions)
+ 3. Anàlisi factorial en detall, + MCIA + RGCCA
+ 4. TFM sobre workflows i automatització -> Paquet targets en general
 
 Targets PIPELINE concept:
 
 ![Snag_2205250](https://user-images.githubusercontent.com/11822013/209192276-3b872b36-5d78-43b8-a782-e8ce4cdf88df.png)
 
 Pipeline de R basado en el paquete targets, que permite controlar pasos, visualizar el flujo de trabajo, generar informes rmd --> HTML
+
+
 
 # Results
 
