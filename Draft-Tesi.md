@@ -30,6 +30,21 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 
 # Introduction
 ## Omics data analyses
+
+3 problemes esencials (by Alex):
+
+* Los datos pueden ser parcialmente incompletos, especialmente en estudios multiómicos, en los que es
+habitual que no se disponga de todos los tipos de datos para todos los individuos.
+
+* Los resultados de los análisis son difíciles de interpretar: si entendemos que el objetivo último de
+muchos análisis es una mejor comprensión de los procesos biológicos subyacentes, por ejemplo, en las
+enfermedades, es preciso que sea factible establecer una relación clara entre lo que proporciona un
+análisis y lo que esto significa biológicamente. Y esto no siempre es así.
+
+* Los análisis son difíciles de estandarizar y, a menudo, no es sencillo hacer que los pipelines complejos de
+análisis multiómicos que integran múltiples procesos con múltiples fuentes sean fáciles de reproducir o
+comunicar.
+
 Dimensionallity Reduction Techniques
 The p>>n situation
 
