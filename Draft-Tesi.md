@@ -33,17 +33,13 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 
 3 problemes esencials (by Alex):
 
-* Los datos pueden ser parcialmente incompletos, especialmente en estudios multiómicos, en los que es
-habitual que no se disponga de todos los tipos de datos para todos los individuos.
+* Omics data may be partly incomplete, especially in multiomics studies, where not all types of data are usually available for all individuals.
 
-* Los resultados de los análisis son difíciles de interpretar: si entendemos que el objetivo último de
-muchos análisis es una mejor comprensión de los procesos biológicos subyacentes, por ejemplo, en las
-enfermedades, es preciso que sea factible establecer una relación clara entre lo que proporciona un
-análisis y lo que esto significa biológicamente. Y esto no siempre es así.
+* The results of these analyses are difficult to interpret. If we agree that the ultimate goal of many analyzes is a better understanding of the underlying biological processes, for example, in a disease study context, it should be possible to establish a clear relationship between the outcome of an analysis and what this means biologically. And this is not always so.
 
-* Los análisis son difíciles de estandarizar y, a menudo, no es sencillo hacer que los pipelines complejos de
-análisis multiómicos que integran múltiples procesos con múltiples fuentes sean fáciles de reproducir o
-comunicar.
+* These kind of data analytics are difficult to standardize, as it is not easy to make complex pipelines of
+multi-omics analyses, which integrate multiple processes with multiple sources, easy to reproduce or
+communicate.
 
 Més el problema de la p>>n (Dimensionallity Reduction Techniques; The p>>n situation)
 
