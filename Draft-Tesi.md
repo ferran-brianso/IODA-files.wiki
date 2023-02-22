@@ -84,6 +84,17 @@ Working phases, with the corresponding steps, followed in order to achieve the a
 2. Development of methods, either in terms of new algorithms or in terms of combinative workflows, which will be able to improve, and facilitate, the analysis and biological interpretation of those data sets to be integrated. 
 3. Implementation of the methods developed for this study in the appropriate bioinformatics tools, such as an R package or a web-based application, to facilitate their use in the context of biomedical research projects.
 
+Here follows a brief description of these main five activities, the methods in which they are initially based, the objectives that they are related to, and the corresponding results:
+
+1) Application of some state-of-the-art methods for integrative multi-omics data analysis to the study of human brain tissue samples, collected by the Neurovascular Diseases Laboratory at Vall d’Hebron Research Institute. This part is already finished, and led to publications in 2018 and 2021 [37, 38]. Researchers obtained different omics data from necropsies, which had been processed to obtain mRNA, microRNA and protein expression values. Each dataset had been first analyzed independently using standard bioinformatics protocols [20]. These analyses allowed selecting subsets of relevant features, for each type of data, to be used in the integrative analysis. Among all available options, we decided to use two distinct and complementary approaches: (I) Multiple Co-inertia Analysis implemented in Bioconductor packages made4 [21] and mogsa [22], and (II) Regularized Canonical Correlation Analysis with Sparse Partial Least Squares regression (sPLS), provided by mixomics R package [23]. This work had been presented at some meetings [39, 40, 41, 43] and in an already published extended abstract’s series book [35]. This step had been obviously useful for the achievement of the objective number 3 explained in the previous section, which aims on the study of the regulome’s response to ischemic stroke, but also useful for detecting the advantages and drawbacks of the methods applied, thus setting the basis for the work regarding to objective number 2.
+
+2) Reproduction of the same analyses steps performed in point 1) above with publicly available databases, such as distinct omics data from 150 samples from the TCGA-BRCA collection. This data set contains the expression or abundance of mRNA, miRNA and proteomics for 150 breast cancer samples previously prefiltered, as explained in Rohart et al. [29], and allows identifying a good multi-omics signature to discriminate between Basal, Her2 and Luminal A breast cancer subtypes. This work is already finished, and complies with objectives 3 and 2.
+
+3) Use of all the data sets analyzed up to this point to make a comparison of results between the main implemented methods, and eventually some others, which is the aim of objective 1. This is based on quantitative and qualitative comparison and visualization methods, such as those explained by Thallinger [24] and Martin [25], going from simple Venn diagrams to more complex, network analysis, software such as some specific R packages [20] or Cytoscape [26]. The focus here is to use graphical visualization elements to compare the results of the analyses with and without the addition of biological information.
+
+4) Development of new methods and/or workflows in order to improve and/or combine the benefits from the selected approaches, with focus in those allowing the addition of biological significance to the integration process. Here follows an overview of the methods developed to expand the original datasets (X, Y) with annotations (Ax, Ay) to obtain new blocks of data (Nx, Ny,and Nxy). And the workflow has been implemented adapting the integrative pipelines applied so far to the R targets package [33], a pipeline toolkit that improves reproducibility, skipping unnecessary steps already up to date and showing tangible evidence that the results match the underlying code and data. The development of this targets workflow is intended to comply with the objective number 2 of this working plan. 
+
+5) Implementation of the methods resulting from 4) as a new R package to be submitted to Bioconductor repository [27], and, finally, to complete objective 4 of this thesis plan, as a web application [28] to be used in further steps of the current biomedical research projects in which our collaborators are implied, as well as in future studies.
 
 ## Explanation of the methods
 
@@ -158,4 +169,68 @@ Pipeline de R basado en el paquete targets, que permite controlar pasos, visuali
 
 # Conclusions
 
+• The need for a better biological interpretation of multi-omics integrative methods let us to consider the inclusion of biological information during (not after) the analysis process
+• We propose a method focused on the expansion of the starting omics datasets, by adding new annotation-derived features to those matrices, before applying the integrative analysis
+• This approach allows the inclusion of relevant information from the main biological annotation tools, as well as any custom annotation, combined with the use our preferred Dimension Reduction techniques
+• We have implemented a pipeline for reproducible and easy-to-use execution, that facilitates the control of each step, the visualization of results and their reporting to PDF/HTML formats.
+
+
 # Bibliografy
+
+## References
+1) Lenzerini, M. Data integration: A theoretical perspective. PODS, Madison, Wisconsin, USA, 2002. 
+2) Cisek, K. Nephrol Dial Transplant. 2015 
+3) Wang, K. Expert Rev Proteomics. 2014 
+4) Wang, H. Front Med. 2014 
+5) Wanichthanarak, K. Biomark Insights. 2015 
+6) Gomez-Cabrero, D. BMC Syst Biol. 2014 
+7) Wheelock, ÅM. Mol Biosyst. 2013 
+8) Lé Cao, K-A. Bioinformatics. 2009 
+9) Culhane, AC. BMC Bioinformatics. 2003
+10) Meng, C. Brief Bioinformatics. 2016
+11) Cavill, R. Brief Bioinformatics. 2016
+12) Wu, C. High-Throughput. 2019
+13) Ashburner, M. Nature Genetics. 2000
+14) Busold, CH. Bioinformatics. 2005
+15) de Tayrac, M. BMC Genomics 2009	
+16) Huang, DW. Nucl Acids Res. 2009
+17) Tyekucheva, S. Genome Biology 2011
+18) TCGA Research Network: http://cancergenome.nih.gov/
+19) TCGA-BRCA Project: https://portal.gdc.cancer.gov/projects/TCGA-BRCA
+20) R Development Core Team. 2008
+21) Culhane, AC. Bioinformatics. 2005
+22) Meng, C. bioRxiv. 2016
+23) Lé Cao, K-A. 2016 https://cran.r-project.org/package=mixOmics
+24) Pucher, BM. Brief Bioinform. 2018 
+25) Martin, A. BMC Bioinformatics. 2010
+26) Cline, MS. Nature Protocols. 2007
+27) Huber, W. Nature Methods. 2015
+28) Shiny by RStudio: http://shiny.rstudio.com/
+29) Rohart, F PLoS Computational Biology 2017
+30) Subramanian, I. Bioinformatics and Biology Insights. 2020
+31) Krassowski, M. Frontiers in Genetics. 2020
+32) Cantini, L.  Nature Communications. 2021
+33) Landau, W. M. Journal of Open Source Software. 2021
+
+## Related publications
+34) CJ. Rodríguez-Hernández, S. Mateo-Lozano, M. García, C. Casalà, F. Briansó, N. Castrejón, E. Rodríguez, M. Sunol, AM. Carcaboso, C. Lavarino, J. Mora, and C. de Torres. 2016. Cinacalcet inhibits neuroblastoma tumor growth and upregulates cancer-testis antigens. Oncotarget, 7 (13):16112–16129, March 2016. ISSN 1949-2553. [doi: 10.18632/oncotarget.7448](https://doi.org/10.18632/oncotarget.7448).
+
+35) F. Briansó, T. García-Berrocoso, J. Montaner, and A. Sánchez-Pla. 2017. Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue after Ischemic Stroke. In: Ainsbury E., Calle M., Cardis E., Einbeck J., Gómez G., Puig P. (eds) Extended Abstracts Fall 2015. Trends in Mathematics, vol 7. Birkhäuser, Cham
+
+36) S. Rodriguez-Fernandez, I. Pujol-Autonell, F. Briansó, D. Perna-Barrull, M. Cano-Sarabia, S. Garcia-Jimeno, A. Villalba, A. Sanchez, E. Aguilera, F. Vázquez, J. Verdaguer, D. Maspoch, and M. Vives-Pi. 2018. Phosphatidylserine-Liposomes Promote Tolerogenic Features on Dendritic Cells in Human Type 1 Diabetes by Apoptotic Mimicry. Front. Immunol, 9:253, February 2018. [doi: 10.3389/fimmu.2018.00253](https://doi.org/10.3389/fimmu.2018.00253)
+
+37) A. Simats, L. Ramiro, T. García-Berrocoso, F. Briansó, R. Gonzalo, L. Martín, A. Sabé, N. Gill, A. Penalba, N. Colomé, A. Sánchez-Pla, F. Canals, A. Bustamante, A. Rosell, J. Montaner. 2020. A mouse brain-based multi-omics integrative approach reveals potential blood biomarkers for ischemic stroke. Molecular & Cellular Proteomics August 31, 2020, mcp.RA120.002283; [doi: 10.1074/mcp.RA120.002283](https://doi.org/10.1074/mcp.RA120.002283)
+
+38) L. Ramiro, T. García-Berrocoso, F. Briansó, L. Goicoechea, A. Simats, V. Llombart, R. Gonzalo, A. Hainard, E. Martínez-Saez, F. Canals, JC. Sanchez, A. Sánchez-Pla, J. Montaner. 2021. Integrative Multi-omics Analysis to Characterize Human Brain Ischemia. Mol Neurobiol 58, 4107–4121 (2021). [doi: 10.1007/s12035-021-02401-1](https://doi.org/10.1007/s12035-021-02401-1)
+
+## Other scientific communications
+39) XXVIIIth International Biometric Conference IBC2016 (Jul.2016) Poster presentation.  Integrative Analysis of Transcriptomics and Proteomics Data for the Characterization of Brain Tissue After Ischemic Stroke. F. Briansó, T. García-Berrocoso, J. Montaner, and A. Sánchez.
+
+40) The 15th European Conference on Computational Biology ECCB (Sep.2016) Poster presentation. Multivariate Methods for the Integrative Analysis of Transcriptomics and Proteomic Data in a Study on Ischemic Stroke. F. Briansó, T. García-Berrocoso, J. Montaner, and A. Sánchez-Pla.
+
+41) X Simposi de Neurobiologia de la Societat Catalana de Biologia (Oct.2016) Poster presentation. Exploring brain gene expression changes following ischemic stroke through microarrays. T. García-Berrocoso, L. Goicoechea, A. Simats, F. Briansó, R. Gonzalo, E. Martínez-Saez, T. Moliné, A. Sánchez-Pla, and J. Montaner.
+
+42) 28th Symposium on Cerebral Blood Flow, Metabolism and Function (Apr.2017) Short talk. Perivascular macrophages attract neutrophils to the brain after ischemia. J. Pedragosa, A. Salas-Pérdomo, M. Gallizioli, R. Cugota, F. Briansó, F. Pérez-Asensio, A. Gieryng, B. Kaminska, F. Miró-Mur, and AM. Planas.
+
+43) 28th Symposium on Cerebral Blood Flow, Metabolism and Function (Apr.2017) Poster presentation. Integrative analysis of transcriptomics and proteomics data for the molecular characterization of human brain after ischemic stroke. T. García-Berrocoso, A. Simats, F. Briansó, V. Llombart, A. Hainard, A. Sánchez-Pla, JC. Sanchez, and J. Montaner.
+
