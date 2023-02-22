@@ -222,12 +222,13 @@ Correlation Circle (left), with most relevant genes, proteins and added GO annot
 ## (Opcional, if possible) Analysis of omics data very similar vs very different in terms of Bio Annotations
 
 # Discussion
+Resum de l'article. Apuntant a les conclusions. Comentant problemes i limitacions (emprar combinacions lineals de variables per crear-ne de noves).
 
-[punts de millora]
+Possibles extensions [punts de millora]
 - Poder fer servir 3 o més conjunts de dades
 - Poder ponderar els pesos de les anotacions, segons tipus, data set d'origen, etc.
 - Permetre treballar amb dades faltants o, fins i tot, blocs de dades faltants.
-
+- Millorar les opcions del paquet: mètodes d'anotació bio, mètodes d'integració, tipus de gràfics resultants...
 
 # Conclusions
 
