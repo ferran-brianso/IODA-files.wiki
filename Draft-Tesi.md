@@ -201,17 +201,17 @@ segons la estructura de la intersecció de les 2 taules
 
 ## Results from the analysis of human brain tissue samples
 
-## Results from the analysis of 150 TCGA-BRCA samples
-
-Some of the graphical results of the analysis of the 150 samples from TCGA-BRCA: Heat maps (A, C) and association networks (B, D) resulting from the integration by Regularized Canonical Correlations Analysis with mixomics R package. Performed with the original data sets (A, B) or using data expanded with biological annotations to Gene Ontology (C, D), so adding some GO terms to the features from each source, where the outputs contain higher level of information (higher density in both type of plots). 
-
-![Snag_22dbacf](https://user-images.githubusercontent.com/11822013/220703628-02551970-3b9e-4b0b-aa47-ef2876a29097.png)
-
 ## Results from the expansion of omics data with biological annotations
 
 Snapshot (F) of one of the heat maps created to show the expanded matrices obtained in (Figura X prèvia, a mètodes, C).
 ![Snag_2347901](https://user-images.githubusercontent.com/11822013/220705273-8e86776b-69af-45e8-a2e2-d7a360fdf93a.png)
 
+
+## Results from the analysis of 150 TCGA-BRCA samples
+
+Some of the graphical results of the analysis of the 150 samples from TCGA-BRCA: Heat maps (A, C) and association networks (B, D) resulting from the integration by Regularized Canonical Correlations Analysis with mixomics R package. Performed with the original data sets (A, B) or using data expanded with biological annotations to Gene Ontology (C, D), so adding some GO terms to the features from each source, where the outputs contain higher level of information (higher density in both type of plots). 
+
+![Snag_22dbacf](https://user-images.githubusercontent.com/11822013/220703628-02551970-3b9e-4b0b-aa47-ef2876a29097.png)
 
 ## Results from the application of MFA on TCGA-BRCA data with, and without, expanded data
 
@@ -219,6 +219,7 @@ Correlation Circle (left), with most relevant genes, proteins and added GO annot
 
 ![Snag_232c73a](https://user-images.githubusercontent.com/11822013/220704863-af771b1d-0631-4deb-b7f7-911b63eca239.png)
 
+## (Opcional, if possible) Analysis of omics data very similar vs very different in terms of Bio Annotations
 
 # Discussion
 
