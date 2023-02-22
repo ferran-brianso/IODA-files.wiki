@@ -189,11 +189,20 @@ Pipeline de R basado en el paquete targets, que permite controlar pasos, visuali
 
 # Results
 
+## Resultats de l'anàlisi realitzat en els estudis de ictus en mostres del VHIR
+
+## Resultats de l'anàlisi de dades de TCGA-BRCA
+
+Some of the graphical results of the analysis of the 150 samples from TCGA-BRCA: Heat maps (A, C) and association networks (B, D) resulting from the integration by Regularized Canonical Correlations Analysis with mixomics R package. Performed with the original data sets (A, B) or using data expanded with biological annotations to Gene Ontology (C, D), so adding some GO terms to the features from each source, where the outputs contain higher level of information (higher density in both type of plots). 
+
+![Snag_22dbacf](https://user-images.githubusercontent.com/11822013/220703628-02551970-3b9e-4b0b-aa47-ef2876a29097.png)
+
 # Discussion
 
 [punts de millora]
 - Poder fer servir 3 o més conjunts de dades
 - Poder ponderar els pesos de les anotacions, segons tipus, data set d'origen, etc.
+- Permetre treballar amb dades faltants o, fins i tot, blocs de dades faltants.
 
 
 # Conclusions
