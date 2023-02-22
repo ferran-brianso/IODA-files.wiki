@@ -31,7 +31,7 @@ La redacció de les tesis haurà de ser en una de les dues llengües oficials a 
 # Introduction
 ## Omics data analyses
 
-3 problemes esencials (by Alex):
+3 problemes esencials (veure projecte recerca Alex):
 
 * Omics data may be partly incomplete, especially in multiomics studies, where not all types of data are usually available for all individuals.
 
