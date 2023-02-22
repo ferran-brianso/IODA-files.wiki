@@ -45,8 +45,7 @@ análisis y lo que esto significa biológicamente. Y esto no siempre es así.
 análisis multiómicos que integran múltiples procesos con múltiples fuentes sean fáciles de reproducir o
 comunicar.
 
-Dimensionallity Reduction Techniques
-The p>>n situation
+Més el problema de la p>>n (Dimensionallity Reduction Techniques; The p>>n situation)
 
 ## Integrative analyses
 Allows the combination of distinct omics data.
