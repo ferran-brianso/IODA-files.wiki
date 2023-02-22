@@ -189,13 +189,22 @@ Pipeline de R basado en el paquete targets, que permite controlar pasos, visuali
 
 # Results
 
-## Resultats de l'anàlisi realitzat en els estudis de ictus en mostres del VHIR
+## Results from the analysis of human brain tissue samples
 
-## Resultats de l'anàlisi de dades de TCGA-BRCA
+## Results from the analysis of 150 TCGA-BRCA samples
 
 Some of the graphical results of the analysis of the 150 samples from TCGA-BRCA: Heat maps (A, C) and association networks (B, D) resulting from the integration by Regularized Canonical Correlations Analysis with mixomics R package. Performed with the original data sets (A, B) or using data expanded with biological annotations to Gene Ontology (C, D), so adding some GO terms to the features from each source, where the outputs contain higher level of information (higher density in both type of plots). 
 
 ![Snag_22dbacf](https://user-images.githubusercontent.com/11822013/220703628-02551970-3b9e-4b0b-aa47-ef2876a29097.png)
+
+## Results from the expansion of omics data with biological annotations
+
+## Results from the application of MFA on TCGA-BRCA data with, and without, expanded data
+
+Correlation Circle (left), with most relevant genes, proteins and added GO annotations. Distribution of samples (right) along the first two plotted dimensions. Both results coming from the application of Multiple Factor Analysis (FactoMineR and factoextra R packages) performed on the same 150 samples (Basal, Her2 and LuminalA conditions) from TCGA-BRCA.
+
+![Snag_232c73a](https://user-images.githubusercontent.com/11822013/220704863-af771b1d-0631-4deb-b7f7-911b63eca239.png)
+
 
 # Discussion
 
