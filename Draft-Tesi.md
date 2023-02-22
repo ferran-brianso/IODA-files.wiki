@@ -185,6 +185,17 @@ Targets PIPELINE concept:
 
 Targets workflow diagram showing the steps corresponding with the complete process: The pipeline starts from (A) a couple of ‘omics-derived input data sets (e.g. pre-processed gene expression and protein abundance matrices). These are converted to R data frames with features in rows and samples in columns. Then, a data frame containing related annotations (B) is created, or loaded, for each given input matrix, and used to expand these original data, in order to end up with a pair of data frames (C) containing the original values plus the average expression/abundance values of the features related to each annotation as new features in additional rows. After that, distinct Dimension Reduction Methods are applied to perform the integrative analysis (D), and finally, an R markdown report (E) is rendered to show steps and main results of the full process. 
 
+## Comparison of ODA results
+
+### Numeric measurement
+% variabilitat explicat
+segons la estructura de la intersecció de les 2 taules
+
+### Biological interpretation
+
+
+## R Package Creation
+
 
 # Results
 
