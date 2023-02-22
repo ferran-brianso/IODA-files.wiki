@@ -110,7 +110,9 @@ All these objectives are in agreement with the tasks defined within a project pa
 Working phases, with the corresponding steps, followed in order to achieve the above objectives:
 
 1. Application of integrative multi-omics methods to (I) the analysis of specific data sets provided by research units from our former affiliation center, VHIR, and other research institutions that we collaborate with [34, 36, 37] and (II) to the integrative analysis of larger data sets from public data bases, such as Breast Cancer samples from the TCGA project [18, 19]. 
+
 2. Development of methods, either in terms of new algorithms or in terms of combinative workflows, which will be able to improve, and facilitate, the analysis and biological interpretation of those data sets to be integrated. 
+
 3. Implementation of the methods developed for this study in the appropriate bioinformatics tools, such as an R package or a web-based application, to facilitate their use in the context of biomedical research projects.
 
 Here follows a brief description of these main five activities, the methods in which they are initially based, the objectives that they are related to, and the corresponding results:
@@ -131,7 +133,9 @@ Here follows a brief description of these main five activities, the methods in w
 
 [Passos principals]
 A. Pre process omics datasets in order to include biological information before the joint analysis --> Expanded datasets
+
 B. Analysis of the expanded datasets by the use of contrasted joint Dimensionallity Reduction techniques
+
 C. Process semi automation in ease to use tools
 
 
