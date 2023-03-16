@@ -1,5 +1,8 @@
 Pàgina per anar redactant el draft de la tesi doctoral
 
+Decideixo posar-me ja amb la versió R Markdown y seguir aquesta plantilla:
+[https://ulyngs.github.io/oxforddown/index.html](https://ulyngs.github.io/oxforddown/index.html)
+
 Segons el requeriments de la UB
 [http://www.ub.edu/doctorat_biomedicina/docs/Estructura_programa/normativa_tesi_catala.pdf](http://www.ub.edu/doctorat_biomedicina/docs/Estructura_programa/normativa_tesi_catala.pdf)
 
