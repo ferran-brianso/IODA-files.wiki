@@ -29,6 +29,11 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4256219/
 * ¿Fer-ho un cop tinguem la integració de les òmiques més anotacions?
 * Preparar data sets on la info biològica sigui molt semblant
 
+### 2023-04-21:
+Ja tinc Rmd pel draft de la tesi funcional. Vaig afegint continguts i regenerant el PDF a cada pas. He creat repo a github https://github.com/ferran-brianso/draftPhDRmd
+
+### Alguns meets de 2023 no reportats
+
 ### 2022-12-22:
 * https://www.sfbi.fr/emplois/offre/202211220635-stage-integration-of-a-priori-biological-knowledge-in-multi-omics-analysis-methods
 This has been the focus of the last decade, where an astonishing number of multi-omics methods have been flourishing in the literature (Hesami et al., 2022). Very recently, in order to understand the capabilities of all these tools, benchmarks have been published (Cantini et al., 2021; Meng et al., 2016; Pierre-Jean et al., 2020; Rappoport and Shamir, 2018).
