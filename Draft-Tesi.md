@@ -10,12 +10,12 @@ Pel que fa a la tesi clàssica:
 
 1.1.- Per la redacció de la tesi en aquest format, s’indica a continuació l’estructura que ha de tenir, respectant la normativa general de la Universitat de Barcelona:
 - Contingut (índex)
-- Introducció
-- Objectius
-- Metodologia
-- Resultats
-- Discussió
-- Conclusions
+# Introducció
+# Objectius
+# Metodologia
+# Resultats
+# Discussió
+# Conclusions
 - Bibliografia
 
 1.2.- Per altra banda, en la primera pàgina de la tesi s’haurà de fer constar:
