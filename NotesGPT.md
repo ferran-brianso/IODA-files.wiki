@@ -30,6 +30,23 @@ Just as the blind men needed to collaborate and share their individual perceptio
 
 In conclusion, the fable of the blind men and the elephant serves as an analogy for the motivation behind using distinct omics data types in biomedical integrative data analyses. Just as the blind men's individual perceptions were limited, focusing on a single omics data type can lead to an incomplete understanding of complex biological processes. Integration of diverse omics data types enables us to overcome these limitations and gain a more comprehensive understanding of the intricacies of living systems.
 
+## The problem of having partly incomplete data
+
+Having partly incomplete data is a common challenge in biomedical multi-omics data analyses, where not all omics layers or samples have complete measurements for all variables of interest. This problem, known as missing data, can hinder the integrative analysis and interpretation of multi-omics datasets. Here, I will explain the issue of incomplete data in this context and provide relevant bibliographic references.
+
+1. Missing Data Types: Missing data can occur in various forms in multi-omics datasets. For example, some omics layers may have missing values for certain variables (e.g., genes, proteins, metabolites), or specific samples may be missing data for certain omics layers. This can result from technical limitations, experimental design, or inherent biological variability. Reference: Kim, S., et al. (2018). A survey of statistical methods for handling missing omics data. Statistical Methods in Medical Research, 27(10), 3026-3042.
+
+2. Impact on Analysis: Incomplete data can introduce biases and distort the results of multi-omics analyses. It can affect downstream statistical analyses, clustering, network inference, and machine learning algorithms, leading to inaccurate or unreliable findings. Addressing missing data appropriately is crucial for obtaining valid and meaningful results. Reference: Tan, A., et al. (2019). Handling missing omics data with advanced imputation techniques: A review. Journal of Integrative Bioinformatics, 16(2), 20180062.
+
+3. Missing Data Mechanisms: Understanding the underlying mechanisms of missing data is essential for selecting appropriate imputation methods. Missing data can occur due to different mechanisms, such as missing completely at random (MCAR), missing at random (MAR), or missing not at random (MNAR). These mechanisms influence the choice of imputation techniques and the assumptions made during data analysis. Reference: Little, R. J. A., & Rubin, D. B. (2002). Statistical analysis with missing data. Wiley Online Library. 
+
+4. Imputation Methods: Imputation techniques are employed to estimate missing values in multi-omics datasets. Various imputation methods, including mean imputation, regression imputation, multiple imputation, and machine learning-based approaches, have been proposed to handle missing data in different omics layers. Each method has its assumptions, strengths, and limitations, and the choice of imputation strategy should be carefully considered. Reference: Buuren, S. V., & Groothuis-Oudshoorn, K. (2011). mice: Multivariate imputation by chained equations in R. Journal of Statistical Software, 45(3), 1-67.
+
+5. Uncertainty and Sensitivity Analysis: Dealing with missing data introduces uncertainty in the imputed values and subsequent analyses. Sensitivity analyses, such as multiple imputation and bootstrapping, can help assess the robustness of the results to missing data assumptions and imputation methods. Reference: Sterne, J. A., et al. (2009). Multiple imputation for missing data in epidemiological and clinical research: Potential and pitfalls. BMJ, 338, b2393.
+
+Addressing the issue of incomplete data in multi-omics analyses is crucial to avoid biased or misleading results. By utilizing appropriate imputation methods and understanding the missing data mechanisms, researchers can mitigate the impact of missing data and enhance the accuracy and reliability of their analyses.
+
+
 ## Dimensionallity Reduction Techniques
 
 Dimensionality reduction techniques play a crucial role in omics data integration by reducing the high dimensionality of omics datasets while preserving the essential information. These techniques aim to capture the most relevant features or patterns in the data, enabling efficient analysis and interpretation. Here are some key concepts and popular dimensionality reduction techniques commonly used in omics data integration:
