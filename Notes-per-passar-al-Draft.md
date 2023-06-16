@@ -1,4 +1,4 @@
-# Omics data integration overview
+## Omics data integration overview
 
 Omics data integration involves the integration of multiple high-throughput datasets, such as genomics, transcriptomics, proteomics, metabolomics, and epigenomics, to generate a comprehensive view of biological systems.
 
