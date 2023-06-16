@@ -46,21 +46,6 @@ Having partly incomplete data is a common challenge in biomedical multi-omics da
 
 Addressing the issue of incomplete data in multi-omics analyses is crucial to avoid biased or misleading results. By utilizing appropriate imputation methods and understanding the missing data mechanisms, researchers can mitigate the impact of missing data and enhance the accuracy and reliability of their analyses.
 
-
-## Dimensionallity Reduction Techniques
-
-Dimensionality reduction techniques play a crucial role in omics data integration by reducing the high dimensionality of omics datasets while preserving the essential information. These techniques aim to capture the most relevant features or patterns in the data, enabling efficient analysis and interpretation. Here are some key concepts and popular dimensionality reduction techniques commonly used in omics data integration:
-
-1. Principal Component Analysis (PCA): PCA is a widely used linear dimensionality reduction technique that identifies orthogonal directions, known as principal components, in the data that explain the maximum amount of variance. By projecting the data onto a lower-dimensional space defined by the principal components, PCA can effectively reduce the dimensionality while retaining the most significant information. PCA has been applied successfully in various omics data integration studies. Reference: Jolliffe, I. T. (2002). Principal component analysis. Wiley Online Library.
-
-2. Independent Component Analysis (ICA): ICA is a statistical technique that aims to separate a multi-dimensional dataset into independent components by assuming that the observed data are a linear combination of independent sources. ICA has been applied to omics data integration, particularly in scenarios where the sources represent different biological processes or sources of variation. Reference: Hyvärinen, A., Karhunen, J., & Oja, E. (2004). Independent component analysis. Wiley Online Library.
-
-3. Non-Negative Matrix Factorization (NMF): NMF is a popular technique for dimensionality reduction that factorizes a non-negative data matrix into two low-rank non-negative matrices. NMF has been widely used in omics data integration to uncover underlying biological processes and identify gene modules or functional units. Reference: Lee, D. D., & Seung, H. S. (1999). Learning the parts of objects by non-negative matrix factorization. Nature, 401(6755), 788-791.
-
-4. t-Distributed Stochastic Neighbor Embedding (t-SNE): t-SNE is a nonlinear dimensionality reduction technique that focuses on preserving the local structure of the data. It maps high-dimensional data points into a lower-dimensional space, emphasizing the relationships between nearby points. t-SNE has been particularly useful for visualizing complex omics datasets and revealing clusters or subgroups of samples. Reference: Maaten, L. V. D., & Hinton, G. (2008). Visualizing data using t-SNE. Journal of Machine Learning Research, 9(Nov), 2579-2605.
-
-These are just a few examples of dimensionality reduction techniques commonly used in omics data integration. It's important to note that the choice of technique depends on the specific characteristics of the omics data and the research question at hand. Many studies combine multiple dimensionality reduction methods to fully explore and integrate different aspects of the data.
-
 ## Results interpretation in the context of integrative multi-omics data analyses
 
 Interpretation of results in integrative multi-omics data analyses is a critical challenge due to the complexity and high dimensionality of the data, as well as the need to integrate information from multiple omics layers. Here, I will explain the problem of result interpretation in this context and provide relevant bibliographic references.
@@ -78,3 +63,36 @@ Interpretation of results in integrative multi-omics data analyses is a critical
 In summary, the problem of result interpretation in integrative multi-omics data analyses stems from the challenges of data integration, high dimensionality, contextual understanding, validation, and visual exploration. Addressing these challenges requires a combination of statistical methods, biological knowledge, and interactive tools to extract meaningful insights from the integrated data.
 
 Please note that the references provided here are a starting point, and there is a vast body of literature available on this topic that can provide further in-depth understanding of the challenges and strategies for result interpretation in integrative multi-omics data analyses.
+
+## Data processing and standarization
+
+Data processing and standardization are critical steps in biomedical multi-omics data analyses to ensure data quality, comparability, and compatibility across different omics layers and studies. In this context, I will explain the problem of data processing and standardization and provide relevant bibliographic references.
+
+1. Data Preprocessing: Raw multi-omics data often require preprocessing steps to handle technical variations, correct systematic biases, and remove noise. This may involve background correction, normalization, batch effect removal, and quality control measures to ensure data quality and comparability. Reference: Tarazona, S., et al. (2015). Data quality aware analysis of differential expression in RNA-seq with NOISeq R/Bioc package. Nucleic Acids Research, 43(21), e140.
+
+2. Integration Challenges: Integrating multi-omics data involves combining information from different omics layers, which may have distinct measurement scales, dynamic ranges, and data distributions. Harmonizing the data across omics layers is necessary to enable meaningful comparisons and integrative analyses. Reference: Meng, C., et al. (2014). Dimension reduction techniques for the integrative analysis of multi-omics data. Briefings in Bioinformatics, 17(4), 628-641.
+
+3. Missing Data Handling: In multi-omics datasets, missing data can be present due to technical limitations or experimental designs. Proper handling of missing data, such as imputation or exclusion strategies, is crucial to avoid biases and ensure accurate analyses. Reference: Zhou, Y., et al. (2021). Missing data imputation in single-cell RNA sequencing and its implications in integrative multi-omics analysis. Briefings in Bioinformatics, 22(5), bbaa212.
+
+4. Standardization and Metadata: Standardization of data formats, annotation, and metadata is vital for data sharing, reproducibility, and cross-study comparisons. The use of common data standards and ontologies facilitates data integration and harmonization efforts.
+Reference: Sansone, S. A., et al. (2012). Toward interoperable bioscience data. Nature Genetics, 44(2), 121-126.
+
+5. Quality Control: Implementing quality control measures is essential to identify and remove low-quality or unreliable data points. Quality control procedures can include outlier detection, sample exclusion criteria, and identifying technical artifacts or batch effects. Reference: Leek, J. T., et al. (2010). Tackling the widespread and critical impact of batch effects in high-throughput data. Nature Reviews Genetics, 11(10), 733-739.
+
+Effective data processing and standardization in multi-omics analyses are crucial for accurate and meaningful interpretations. These steps ensure data quality, comparability, and compatibility, enabling integrative analyses and cross-study comparisons.
+
+
+
+## Dimensionallity Reduction Techniques
+
+Dimensionality reduction techniques play a crucial role in omics data integration by reducing the high dimensionality of omics datasets while preserving the essential information. These techniques aim to capture the most relevant features or patterns in the data, enabling efficient analysis and interpretation. Here are some key concepts and popular dimensionality reduction techniques commonly used in omics data integration:
+
+1. Principal Component Analysis (PCA): PCA is a widely used linear dimensionality reduction technique that identifies orthogonal directions, known as principal components, in the data that explain the maximum amount of variance. By projecting the data onto a lower-dimensional space defined by the principal components, PCA can effectively reduce the dimensionality while retaining the most significant information. PCA has been applied successfully in various omics data integration studies. Reference: Jolliffe, I. T. (2002). Principal component analysis. Wiley Online Library.
+
+2. Independent Component Analysis (ICA): ICA is a statistical technique that aims to separate a multi-dimensional dataset into independent components by assuming that the observed data are a linear combination of independent sources. ICA has been applied to omics data integration, particularly in scenarios where the sources represent different biological processes or sources of variation. Reference: Hyvärinen, A., Karhunen, J., & Oja, E. (2004). Independent component analysis. Wiley Online Library.
+
+3. Non-Negative Matrix Factorization (NMF): NMF is a popular technique for dimensionality reduction that factorizes a non-negative data matrix into two low-rank non-negative matrices. NMF has been widely used in omics data integration to uncover underlying biological processes and identify gene modules or functional units. Reference: Lee, D. D., & Seung, H. S. (1999). Learning the parts of objects by non-negative matrix factorization. Nature, 401(6755), 788-791.
+
+4. t-Distributed Stochastic Neighbor Embedding (t-SNE): t-SNE is a nonlinear dimensionality reduction technique that focuses on preserving the local structure of the data. It maps high-dimensional data points into a lower-dimensional space, emphasizing the relationships between nearby points. t-SNE has been particularly useful for visualizing complex omics datasets and revealing clusters or subgroups of samples. Reference: Maaten, L. V. D., & Hinton, G. (2008). Visualizing data using t-SNE. Journal of Machine Learning Research, 9(Nov), 2579-2605.
+
+These are just a few examples of dimensionality reduction techniques commonly used in omics data integration. It's important to note that the choice of technique depends on the specific characteristics of the omics data and the research question at hand. Many studies combine multiple dimensionality reduction methods to fully explore and integrate different aspects of the data.
