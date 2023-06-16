@@ -16,3 +16,17 @@ In addition to the technical aspects, it is essential to consider the biological
 
 Overall, the integration of omics data holds great promise for advancing our understanding of complex biological processes and diseases. However, it requires careful consideration of data preprocessing, integration methods, and biological context to ensure reliable and meaningful results.
 
+## Dimensionallity Reduction Techniques
+
+Dimensionality reduction techniques play a crucial role in omics data integration by reducing the high dimensionality of omics datasets while preserving the essential information. These techniques aim to capture the most relevant features or patterns in the data, enabling efficient analysis and interpretation. Here are some key concepts and popular dimensionality reduction techniques commonly used in omics data integration:
+
+1. Principal Component Analysis (PCA): PCA is a widely used linear dimensionality reduction technique that identifies orthogonal directions, known as principal components, in the data that explain the maximum amount of variance. By projecting the data onto a lower-dimensional space defined by the principal components, PCA can effectively reduce the dimensionality while retaining the most significant information. PCA has been applied successfully in various omics data integration studies. Reference: Jolliffe, I. T. (2002). Principal component analysis. Wiley Online Library.
+
+2. Independent Component Analysis (ICA): ICA is a statistical technique that aims to separate a multi-dimensional dataset into independent components by assuming that the observed data are a linear combination of independent sources. ICA has been applied to omics data integration, particularly in scenarios where the sources represent different biological processes or sources of variation. Reference: Hyvärinen, A., Karhunen, J., & Oja, E. (2004). Independent component analysis. Wiley Online Library.
+
+3. Non-Negative Matrix Factorization (NMF): NMF is a popular technique for dimensionality reduction that factorizes a non-negative data matrix into two low-rank non-negative matrices. NMF has been widely used in omics data integration to uncover underlying biological processes and identify gene modules or functional units. Reference: Lee, D. D., & Seung, H. S. (1999). Learning the parts of objects by non-negative matrix factorization. Nature, 401(6755), 788-791.
+
+4. t-Distributed Stochastic Neighbor Embedding (t-SNE): t-SNE is a nonlinear dimensionality reduction technique that focuses on preserving the local structure of the data. It maps high-dimensional data points into a lower-dimensional space, emphasizing the relationships between nearby points. t-SNE has been particularly useful for visualizing complex omics datasets and revealing clusters or subgroups of samples. Reference: Maaten, L. V. D., & Hinton, G. (2008). Visualizing data using t-SNE. Journal of Machine Learning Research, 9(Nov), 2579-2605.
+
+These are just a few examples of dimensionality reduction techniques commonly used in omics data integration. It's important to note that the choice of technique depends on the specific characteristics of the omics data and the research question at hand. Many studies combine multiple dimensionality reduction methods to fully explore and integrate different aspects of the data.
+
