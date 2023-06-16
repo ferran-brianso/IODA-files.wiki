@@ -154,7 +154,24 @@ Website: https://nf-co.re/
 Citation: Föll, M., et al. (2017). Omics Pipe: A community-based framework for reproducible multi-omics data analysis. Bioinformatics, 33(13), 2021-2023.
 Website: http://omicspipe.org/
 
+## The _targets_ package
 
+The "targets" R package facilitates the development of reproducible and scalable bioinformatics pipelines, including those for omics data analyses.
+
+Pros of using the "targets" package for developing bioinformatics pipelines:
+Citation: Landau, W. M., et al. (2020). The targets package: A dynamic and stateful pipeline toolset for reproducible research. PLoS Computational Biology, 16(10), e1008374.
+
+* Reproducibility and Data-driven Workflow: The "targets" package promotes reproducible research by explicitly defining dependencies between targets (e.g., files, functions, or computations), enabling automatic tracking of changes and efficient re-execution of specific parts of the pipeline. 
+* Scalability and Parallelization: "targets" leverages parallel computing to distribute computations across multiple cores or machines, enabling efficient processing of large-scale omics datasets and computationally intensive analyses.
+* Modular and Flexible Workflow Design: The package facilitates a modular approach to pipeline development, allowing users to break down complex analyses into smaller, reusable components, enhancing flexibility and modifiability.
+* Integration with Other R Packages: The "targets" package seamlessly integrates with other popular R packages, allowing users to incorporate specialized functions and tools for specific bioinformatics tasks within their pipelines.
+
+Cons of using the "targets" package for developing bioinformatics pipelines: 
+Citation: Landau, W. M., et al. (2020). The targets package: A dynamic and stateful pipeline toolset for reproducible research. PLoS Computational Biology, 16(10), e1008374.
+
+* Learning Curve and Familiarity with R: Using the "targets" package requires familiarity with the R programming language, and users with limited R knowledge may require some time to learn and adapt to the package's concepts and syntax. 
+* Dependency Management and Error Handling: Managing complex dependencies between targets and handling errors within the "targets" pipeline can be challenging, particularly when dealing with large and intricate bioinformatics analyses.
+* Limited Visualization Capabilities: While the "targets" package excels in managing and executing pipelines, it has limited built-in visualization capabilities, and users may need to rely on additional R packages or tools for generating custom visualizations.
 
 ## Dimensionallity Reduction Techniques
 
