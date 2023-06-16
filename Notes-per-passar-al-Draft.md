@@ -186,7 +186,7 @@ Citation: Landau, W. M., et al. (2020). The targets package: A dynamic and state
 * Dependency Management and Error Handling: Managing complex dependencies between targets and handling errors within the "targets" pipeline can be challenging, particularly when dealing with large and intricate bioinformatics analyses.
 * Limited Visualization Capabilities: While the "targets" package excels in managing and executing pipelines, it has limited built-in visualization capabilities, and users may need to rely on additional R packages or tools for generating custom visualizations.
 
-## Dimensionallity Reduction Techniques
+## Dimensionality Reduction Techniques
 
 Dimensionality reduction techniques play a crucial role in omics data integration by reducing the high dimensionality of omics datasets while preserving the essential information. These techniques aim to capture the most relevant features or patterns in the data, enabling efficient analysis and interpretation. Here are some key concepts and popular dimensionality reduction techniques commonly used in omics data integration:
 
