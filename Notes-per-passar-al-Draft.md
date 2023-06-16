@@ -200,6 +200,9 @@ Dimensionality reduction techniques play a crucial role in omics data integratio
 
 These are just a few examples of dimensionality reduction techniques commonly used in omics data integration. It's important to note that the choice of technique depends on the specific characteristics of the omics data and the research question at hand. Many studies combine multiple dimensionality reduction methods to fully explore and integrate different aspects of the data.
 
+Afegir això entre els dos apartats que ja tinc:
+https://compgenomr.github.io/book/matrix-factorization-methods-for-unsupervised-multi-omics-data-integration.html#multiple-factor-analysis
+
 ## Methods for multi-omics data integration that use biological knowledge
 
 Methods that incorporate biological knowledge, such as Gene Ontology (GO) or canonical metabolic pathways, play a crucial role in multi-omics data integration. These methods leverage existing biological knowledge to enhance the interpretation and understanding of complex multi-omics datasets. Here, I will explain some of the main approaches that utilize biological knowledge in multi-omics data integration, along with relevant bibliographic references.
